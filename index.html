@@ -1435,7 +1435,7 @@ document.documentElement.className+=' js';
 <body>
   <div class="app">
     <aside class="side">
-      <h1 class="brand-h1"><a class="brand" href="/" data-cs-back="top" aria-label="Renaise · Portfolio, home"><span class="sig-mk" aria-hidden="true"></span><span class="sr">Renaise · Portfolio</span></a></h1>
+      <h1 class="brand-h1"><a class="brand" href="https://lore.renaise.com" aria-label="Renaise · Lore, the work in order"><span class="sig-mk" aria-hidden="true"></span><span class="sr">Renaise · Portfolio</span></a></h1>
       <section class="statement">
         <p>Renaise is a brand + product designer working from web to world<a class="fnref sm" id="fnref1" href="#fn1" aria-describedby="fn1"><sup>[&#8202;1&#8202;]</sup></a>: identity, product and data visualization for new technology to new productions.</p>
       </section>
@@ -1605,7 +1605,6 @@ document.documentElement.className+=' js';
           <div class="sec">
             <div class="lbl">Milestones</div>
             <div class="body">
-              <div class="row"><span class="nm"><a class="il" href="https://www.onassis.org/onx" target="_blank" rel="noopener"><span class="mk" style="--m:url(/assets/logos/onx.svg);--r:1.827;--h:1.12em"></span><span class="sr">Onassis ONX</span></a> Fellow</span><span class="yr">2026 · New York</span></div>
               <div class="row"><span class="nm"><a class="il" href="https://manual.studioartifice.com" target="_blank" rel="noopener"><span class="mk" style="--m:url(/assets/logos/studio-artifice.png);--r:6.854;--h:1.233em"></span><span class="sr">Studio Artifice</span></a> Prompting Playbook</span><span class="yr">2026</span></div>
               <div class="row"><span class="nm"><a class="il" href="https://flora.ai" target="_blank" rel="noopener"><span class="mk" style="--m:url(/assets/logos/flora.svg?v=2);--r:6.2917;--h:0.931em"></span><span class="sr">FLORA</span></a> Founding Designer</span><span class="yr">2024</span></div>
               <div class="row"><span class="nm"><a class="il" href="https://www.soot.com" target="_blank" rel="noopener"><span class="mk" style="--m:url(/assets/logos/soot.svg);--r:3.775;--h:0.949em"></span><span class="sr">SOOT</span></a> Lead Product Designer</span><span class="yr">2024–25</span></div>
@@ -3275,7 +3274,7 @@ window.__up2x=function(u){ var b=String(u).split('?')[0]; return (window.__UP2X&
   var sec=document.querySelector('.feed'); if(!sec) return;
   var old=sec.querySelector('.sig'); if(!old) return;
   var box=document.createElement('div'); box.className='sig globe g3';
-  box.innerHTML='<div class="g3-cam" role="img" aria-label="Every project as a turning globe of its images. Drag to turn it; select an artifact to step through them, Vector to open the tool, or any other image to open its project."><div class="g3-push"><div class="g3-orb"></div></div><div class="g3-zoom" aria-hidden="true"><div class="g3-zi"></div><video class="g3-zv" muted loop playsinline preload="none"></video></div></div><span class="gl-tip" aria-hidden="true"></span>';
+  box.innerHTML='<div class="g3-cam" role="img" aria-label="Every project as a turning globe of its images. Drag to turn it; select it to open Lore, the full timeline."><div class="g3-push"><div class="g3-orb"></div></div><div class="g3-zoom" aria-hidden="true"><div class="g3-zi"></div><video class="g3-zv" muted loop playsinline preload="none"></video></div></div><span class="gl-tip" aria-hidden="true"></span>';
   old.replaceWith(box); sec.hidden=false;
   var cam=box.querySelector('.g3-cam'), orb=box.querySelector('.g3-orb'), zi=box.querySelector('.g3-zi'), zv=box.querySelector('.g3-zv'), push=box.querySelector('.g3-push'), zoom=box.querySelector('.g3-zoom'), tip=box.querySelector('.gl-tip');
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -3386,14 +3385,8 @@ window.__up2x=function(u){ var b=String(u).split('?')[0]; return (window.__UP2X&
     });
     cam.addEventListener('pointerup',function(e){
       var d=drag; drag=null; if(!d) return;
-      if(d.moved<6){
-        var t=d.t||document.elementFromPoint(e.clientX,e.clientY); t=t&&t.closest&&t.closest('.g3-t');
-        var i=hover>=0?hover:(t?+t.dataset.i:-1);  // the lifted tile has moved off the pointer: open what is lifted
-        if(i>=0){ var slug=A.slugs[tiles[i].t], ob=objOf(A.src[tiles[i].t]), q=ob&&ob.s?seqOf(ob.s):-1;
-          if(ob&&ob.tool){ window.open(ob.tool,'_blank','noopener'); }
-          else if(q>=0&&window.__artOpen){ setHover(-1); window.__artOpen(q,null); }
-          else { var card=document.querySelector('#work a.proj[data-slug="'+slug+'"]'); if(card) card.click(); } }
-      }
+      // A click (not a drag) anywhere on the globe opens Lore, the full timeline (2026-11-29).
+      if(d.moved<6){ location.href='https://lore.renaise.com'; return; }
       kick();
     });
     box.addEventListener('pointerleave',function(){ if(!drag) setHover(-1); });
