@@ -36,6 +36,11 @@
     .meta dt{color:var(--secondary)}
     .meta dd{margin:0}
     figure{margin:0;min-width:0}
+    .lead-plates{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:3px;align-self:start;min-width:0}
+    .lead-plates figure{display:grid;grid-template-rows:1fr auto;border-radius:4px;overflow:hidden;background:var(--plate)}
+    .lead-plates video,.lead-plates img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:var(--plate)}
+    .lead-plates img{height:100%;background:#f0f0f0}
+    .lead-plates figcaption{margin:0;padding:.48rem .55rem;border-top:1px dotted #606062}
     img{display:block;width:100%;height:auto;border-radius:4px;background:var(--plate)}
     figcaption{margin-top:.55rem;color:var(--secondary);font-size:.79rem}
     .links{display:flex;gap:.25rem 1.15rem;align-items:baseline;flex-wrap:wrap}
@@ -52,7 +57,7 @@
     .tools{border-block:1px solid var(--rule);padding:1rem 0;display:flex;align-items:baseline;gap:.15rem 1.2rem;flex-wrap:wrap}
     .tools a{display:inline-flex;align-items:center;min-height:44px}
     .bottom{padding-block:1.35rem 1.85rem}
-    @media(max-width:53rem){.lede{grid-template-columns:1fr}.lede figure{order:1}.lede h2{max-width:20em}}
+    @media(max-width:53rem){.lede{grid-template-columns:1fr}.lead-plates{order:1}.lede h2{max-width:20em}}
     @media(max-width:39rem){.grid{grid-template-columns:1fr}.project+.project{border-top:1px solid var(--rule);padding-top:1.5rem}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
   </style>
@@ -61,19 +66,28 @@
   <div class="wrap">
     <header class="top">
       <a class="wordmark" href="/" aria-label="Renaise Kim, portfolio home">Renaise</a>
-      <a href="/">All work <span aria-hidden="true">&nbsp;↗</span></a>
+      <nav class="links" aria-label="Portfolio sections"><a href="/#experience">Experience</a>
+      <a href="/">All work <span aria-hidden="true">&nbsp;↗</span></a></nav>
     </header>
     <main>
       <section class="intro" aria-labelledby="title">
         <p class="label">Renaise Kim · Selected work</p>
         <h1 id="title">Digital Platforms</h1>
-        <p>I’m a creative director and designer in Brooklyn. I make technical work easier to understand through websites, editorial stories, and tools people can use.</p>
+        <p>I’m a creative director and designer in Brooklyn. I lead campaign identities and design the microsites they launch on. Here’s how that work connects to research, editorial, and motion.</p>
       </section>
       <article class="lede" aria-labelledby="idler">
-        <figure>
-          <img src="/stage/idler/profile-2560.jpg" width="2560" height="1440" alt="Idler’s Skill Profile uses the identity’s geometric units to visualize task performance.">
-          <figcaption>Idler’s Skill Profile. The same geometric units carry through the identity and the live charts.</figcaption>
-        </figure>
+        <div class="lead-plates">
+          <figure>
+            <video id="idler-shell" width="1680" height="1680" controls playsinline muted loop preload="none" poster="/stage/idler/art/shell.jpg" aria-label="Play the Idler Shell motion study">
+              <source src="/stage/idler/art/shell.mp4?v=6" type="video/mp4">
+            </video>
+            <figcaption>Shell motion study made in Vector</figcaption>
+          </figure>
+          <figure>
+            <img src="/stage/idler/profile-2560.jpg" width="2560" height="1440" alt="Idler Skill Profile radar chart comparing performance across task skills">
+            <figcaption>Skill Profile on the live site</figcaption>
+          </figure>
+        </div>
         <div>
           <p class="label">01 / Research data · 2026</p>
           <h2 id="idler">Idler: Show where a result comes from</h2>
@@ -125,5 +139,25 @@
       <a href="mailto:krenaise@gmail.com">krenaise@gmail.com</a>
     </footer>
   </div>
+<script>
+  (function(){
+    var clip=document.getElementById('idler-shell');
+    if(!clip || !window.IntersectionObserver || !window.matchMedia) return;
+    var desktop=matchMedia('(min-width:1024px) and (prefers-reduced-motion:no-preference)');
+    if(!desktop.matches) return;
+    var started=false;
+    new IntersectionObserver(function(entries){
+      var hit=entries[0];
+      if(!hit) return;
+      if(hit.intersectionRatio>=.65 && !started && desktop.matches){
+        started=true;
+        if(clip.paused) clip.play().catch(function(){});
+      }else if(!hit.isIntersecting && started && !clip.paused){
+        clip.pause();
+      }
+    },{threshold:[0,.65]}).observe(clip);
+    desktop.addEventListener('change',function(e){if(!e.matches && !clip.paused) clip.pause();});
+  })();
+</script>
 </body>
 </html>
