@@ -1415,6 +1415,22 @@
   .cv .selection-roles .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.45rem 1.1rem;align-items:baseline;}
   .cv .selection-roles .row .ctx,.cv .selection-roles .row .nm a.il{white-space:normal;overflow-wrap:anywhere;}
   .enter-label{font:400 clamp(.53rem,.85vw,.77rem)/1.1 var(--sans);letter-spacing:.055em;}
+  /* Phone refinement for this alternate only: keep the rail, make room for the work. */
+  @media(max-width:600px){
+    .side{padding-top:.85rem;padding-bottom:.65rem;row-gap:.38rem;}
+    .side .statement p{line-height:1.28;padding-bottom:.25rem;}
+    .side .statement p:last-child{display:flex;align-items:center;flex-wrap:wrap;column-gap:.45rem;padding-bottom:0;}
+    .side .statement p:last-child a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.17em;}
+    .side .socials a{min-height:44px;}
+    .side .filters{margin-top:0;}
+    .find input{min-height:44px;}
+    .wrap{padding-top:.7rem;}
+    #work{padding-top:1.15rem;}
+    #work .layout{row-gap:1.65rem;}
+    #work .cols{gap:.55rem;}
+    .cv .selection-roles .row{grid-template-columns:minmax(0,1fr);gap:.14rem;padding:.55rem 0;}
+    .cv .selection-roles .row .ctx{font-size:.8rem;line-height:1.4;}
+  }
 </style>
 <script>
 // Runs before first paint: resolves the theme so the page never flashes the wrong one.
