@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="Selected digital work by Renaise Kim: research data, editorial storytelling, film direction, and working web tools.">
+  <link rel="canonical" href="https://renaise.com/digital-platforms/">
+  <title>Digital Platforms · Renaise Kim</title>
+  <style>
+    @font-face{font-family:Diatype;src:url(/fonts/Cargo-DiatypePlusVariable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+    @font-face{font-family:Redaction;src:url(/fonts/Redaction-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+    :root{color-scheme:dark;--bg:#161718;--ink:#ececec;--secondary:#b0b0b0;--rule:#535455;--plate:#101010;--sans:Diatype,"Helvetica Neue",Arial,sans-serif;--serif:Redaction,Georgia,serif;--gut:clamp(1.25rem,4vw,4.25rem)}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--sans)}
+    a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px}
+    a:hover{color:#fff}
+    a:focus-visible{outline:2px solid #fff;outline-offset:5px;border-radius:2px}
+    .wrap{max-width:78rem;margin-inline:auto;padding-inline:var(--gut)}
+    .top,.bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+    .top{border-bottom:1px solid var(--rule);padding-block:.7rem}
+    .top a,.bottom a{display:inline-flex;min-height:44px;align-items:center}
+    .wordmark{font:400 1.65rem/1 var(--serif);letter-spacing:-.035em;text-decoration:none}
+    .label{color:var(--secondary);font-size:.72rem;line-height:1.45;letter-spacing:.09em;text-transform:uppercase}
+    .intro{padding-block:clamp(2.5rem,6vw,5rem) clamp(2rem,4.5vw,3.6rem)}
+    h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;text-wrap:balance}
+    h1{font-size:clamp(3.5rem,8.7vw,7rem);line-height:.98;margin:.45rem 0 1.15rem}
+    h2{font-size:clamp(1.9rem,3vw,3.15rem);line-height:1.03;margin:.5rem 0 .8rem}
+    p{margin:0}
+    .intro p:not(.label){max-width:41rem;color:var(--secondary);font-size:clamp(1.05rem,1.6vw,1.25rem)}
+    .lede{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);gap:clamp(1.4rem,4vw,3.25rem);align-items:start;border-block:1px solid var(--rule);padding-block:1.5rem 1.75rem}
+    .lede h2{max-width:12em}
+    .lede p:not(.label),.project p:not(.label){color:var(--secondary);max-width:58ch}
+    .meta{margin:1.15rem 0;display:grid;grid-template-columns:auto 1fr;gap:.4rem .85rem;font-size:.88rem}
+    .meta dt{color:var(--secondary)}
+    .meta dd{margin:0}
+    figure{margin:0;min-width:0}
+    img{display:block;width:100%;height:auto;border-radius:4px;background:var(--plate)}
+    figcaption{margin-top:.55rem;color:var(--secondary);font-size:.79rem}
+    .links{display:flex;gap:.25rem 1.15rem;align-items:baseline;flex-wrap:wrap}
+    .links a{display:inline-flex;min-height:44px;align-items:center}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.65rem clamp(1.4rem,4vw,3.25rem);padding-block:1.75rem}
+    .project{min-width:0}
+    .project h2{font-size:clamp(1.85rem,2.6vw,2.65rem)}
+    .project p:not(.label){margin-bottom:.45rem}
+    .project figure{margin:1rem 0 0}
+    .project figure img{aspect-ratio:16/9;object-fit:contain}
+    .quote{min-height:0;background:var(--plate);border-radius:4px;padding:clamp(1.2rem,2.8vw,1.85rem);margin:1rem 0 0;border:1px solid #303132}
+    .quote blockquote{font:400 clamp(1.3rem,2.2vw,1.85rem)/1.25 var(--serif);margin:0 0 .55rem}
+    .quote cite{color:var(--secondary);font-size:.8rem;font-style:normal}
+    .tools{border-block:1px solid var(--rule);padding:1rem 0;display:flex;align-items:baseline;gap:.15rem 1.2rem;flex-wrap:wrap}
+    .tools a{display:inline-flex;align-items:center;min-height:44px}
+    .bottom{padding-block:1.35rem 1.85rem}
+    @media(max-width:53rem){.lede{grid-template-columns:1fr}.lede figure{order:1}.lede h2{max-width:20em}}
+    @media(max-width:39rem){.grid{grid-template-columns:1fr}.project+.project{border-top:1px solid var(--rule);padding-top:1.5rem}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="wordmark" href="/" aria-label="Renaise Kim, portfolio home">Renaise</a>
+      <a href="/">All work <span aria-hidden="true">&nbsp;↗</span></a>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="title">
+        <p class="label">Renaise Kim · Selected work</p>
+        <h1 id="title">Digital Platforms</h1>
+        <p>I’m a creative director and designer in Brooklyn. I make technical work easier to understand through websites, editorial stories, and tools people can use.</p>
+      </section>
+      <article class="lede" aria-labelledby="idler">
+        <figure>
+          <img src="/stage/idler/profile-2560.jpg" width="2560" height="1440" alt="Idler’s Skill Profile uses the identity’s geometric units to visualize task performance.">
+          <figcaption>Idler’s Skill Profile. The same geometric units carry through the identity and the live charts.</figcaption>
+        </figure>
+        <div>
+          <p class="label">01 / Research data · 2026</p>
+          <h2 id="idler">Idler: Show where a result comes from</h2>
+          <p>I led the identity and launch site for an AI research company. I organized the site around what researchers needed to check: where tasks came from, how they were verified, and how results were graded. I kept training and evaluation separate so readers could tell which kind of evidence they were seeing.</p>
+          <dl class="meta">
+            <dt>My role</dt><dd>Creative direction, identity, web design</dd>
+            <dt>Result</dt><dd>Live site with leaderboards, skill profiles, and cost charts</dd>
+          </dl>
+          <div class="links">
+            <a href="https://studioartifice.com/work/idler/">Read the case study <span aria-hidden="true">&nbsp;↗</span></a>
+            <a href="https://idler.ai/">Visit Idler <span aria-hidden="true">&nbsp;↗</span></a>
+          </div>
+        </div>
+      </article>
+      <div class="grid">
+        <article class="project" aria-labelledby="enter">
+          <p class="label">02 / Editorial · 2026</p>
+          <h2 id="enter">ENTER: The image is a table</h2>
+          <p>I interviewed Andrew Sun and edited a story about his TouchDesigner workshop. We used a familiar internet animation, <em>Bad Apple!!</em>, to show beginners how the software stores images as data and what happens when they change it.</p>
+          <div class="links">
+            <a href="https://artificenyc.substack.com/p/enter-bad-apple-anything-with-touchdesigner">Read the published interview <span aria-hidden="true">&nbsp;↗</span></a>
+          </div>
+          <div class="quote">
+            <blockquote>“At every single point of my workflow, you get to see all of your data points”</blockquote>
+            <cite>Andrew Sun, interviewed and edited by Renaise Kim</cite>
+          </div>
+        </article>
+        <article class="project" aria-labelledby="flow">
+          <p class="label">03 / Film direction · 2025</p>
+          <h2 id="flow">Google Labs Flow: One brief, six films</h2>
+          <p>I set the shared brief and curated the artists for <em>The Depictions of Original Sin</em>, made with Google Labs’ Veo 3. Each artist made their own chapter. I directed how those chapters came together for a public screening in Brooklyn.</p>
+          <div class="links">
+            <a href="https://studioartifice.com/work/flowafx/">Read the project and credits <span aria-hidden="true">&nbsp;↗</span></a>
+          </div>
+          <figure>
+            <img src="/stage/depictions-of-original-sin/film-be-water-zerospace@2x.webp" width="2176" height="1224" alt="Projection from The Depictions of Original Sin at the Brooklyn screening." loading="lazy">
+            <figcaption>Screening documentation. Individual chapters are credited in the project.</figcaption>
+          </figure>
+        </article>
+      </div>
+      <aside class="tools" aria-label="Hands-on prototyping">
+        <span class="label">Built by me</span>
+        <a href="https://artifactory-vector.pages.dev/">Vector, the browser tool I built to animate Idler’s geometry <span aria-hidden="true">&nbsp;↗</span></a>
+        <a href="https://artifactory.codexfoundry.com/">Artifactory, a browser-based 3D design tool <span aria-hidden="true">&nbsp;↗</span></a>
+      </aside>
+    </main>
+    <footer class="bottom">
+      <a class="wordmark" href="/">Renaise Kim</a>
+      <a href="mailto:krenaise@gmail.com">krenaise@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
