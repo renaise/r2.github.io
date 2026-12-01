@@ -25,7 +25,7 @@ html,body{margin:0;width:1200px;height:630px;background:#161718;overflow:hidden}
 .mk{height:64px;aspect-ratio:3802/1888;background:#c4c4c4;-webkit-mask:url(${URL}assets/signature.svg) left center/contain no-repeat}
 p{margin:0;font:400 38px/1.18 R,serif;color:#c4c4c4;letter-spacing:-.005em}
 .u{margin-top:22px;font:400 15px/1 D,sans-serif;color:#6e6e6e;letter-spacing:.01em}
-</style></head><body><div class="g"></div><div class="l"><div class="mk"></div><div><p>Renaise is a brand + product designer working from web to world.</p><div class="u">renaise.com</div></div></div></body></html>`);
+</style></head><body><div class="g"></div><div class="l"><div class="mk"></div><div><p>Renaise Kim is a creative director in Brooklyn.</p><div class="u">renaise.com</div></div></div></body></html>`);
 await c.evaluate(()=>document.fonts.ready); await c.waitForTimeout(800);
 await c.screenshot({path:'assets/og.jpg',type:'jpeg',quality:88});
 await b.close();
