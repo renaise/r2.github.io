@@ -306,7 +306,7 @@
      button beside some words. Four equal pills fill the rail to within 0.6px, which is
      the capsule is the state, not the chrome: only the pressed tab is drawn. The
      border stays on every tab as transparent so nothing shifts when it lands. */
-  .filters button,.filters a{appearance:none;background:transparent;cursor:pointer;
+  .filters button,.filters a,.views button,.views a{appearance:none;background:transparent;cursor:pointer;
     line-height:normal;
     font-family:var(--sans);font-size:.72rem;letter-spacing:0;color:var(--sw4);
     border:0;border-radius:999px;padding:.34rem .6rem;white-space:nowrap;
@@ -317,18 +317,27 @@
   /* The fill is a 30px pill drawn inside the button, so the 44px touch target on phones
      stays tappable without the fill swelling into a circle. */
   .filters button,.filters a{position:relative;isolation:isolate;}
-  .filters button::before,.filters a::before{content:"";position:absolute;left:0;right:0;top:50%;height:30px;
+  .views button,.views a{position:relative;isolation:isolate;}
+  .filters button::before,.filters a::before,.views button::before,.views a::before{content:"";position:absolute;left:0;right:0;top:50%;height:30px;
     transform:translateY(-50%);border-radius:999px;background:transparent;z-index:-1;transition:background-color .2s;}
   .filters button:hover,.filters a:hover{color:var(--ink);}
+  .views button:hover,.views a:hover{color:var(--ink);}
   .filters button:hover::before,.filters a:hover::before{background:color-mix(in srgb,var(--ink) 10%,transparent);}
+  .views button:hover::before,.views a:hover::before{background:color-mix(in srgb,var(--ink) 10%,transparent);}
   .filters a:focus-visible,.filters button:focus-visible{outline:2px dotted var(--accent);outline-offset:3px;}
+  .views a:focus-visible,.views button:focus-visible{outline:2px dotted var(--accent);outline-offset:3px;}
   .filters button[aria-pressed="true"],.filters button[aria-pressed="true"]:hover{color:var(--accent);outline:0;}
+  .views button[aria-pressed="true"],.views button[aria-pressed="true"]:hover{color:var(--accent);outline:0;}
   /* the selected filter still shows keyboard focus; outline:0 above is for the mouse */
   .filters button[aria-pressed="true"]:focus-visible{outline:2px dotted var(--accent);outline-offset:3px;}
+  .views button[aria-pressed="true"]:focus-visible{outline:2px dotted var(--accent);outline-offset:3px;}
   /* One button system (2026-11-19): active is a 20% fill of the ink, hover 10%. */
   .filters button[aria-pressed="true"]::before,.filters button[aria-pressed="true"]:hover::before{background:color-mix(in srgb,var(--ink) 20%,transparent);}
+  .views button[aria-pressed="true"]::before,.views button[aria-pressed="true"]:hover::before{background:color-mix(in srgb,var(--ink) 20%,transparent);}
   .filters button[aria-pressed="true"] .n{opacity:.7;}
+  .views button[aria-pressed="true"] .n{opacity:.7;}
   .filters .n{font-variant-numeric:tabular-nums;opacity:.6;}
+  .views .n{font-variant-numeric:tabular-nums;opacity:.6;}
   /* Four pills in the 234px desktop rail left no air around the labels, so the counts
      show only where the pills get the full width (phones). The status line still
      announces how many are shown. */
@@ -785,7 +794,7 @@
        the desktop rail's negative margin would press the pills into the rule. */
     .filters{margin-top:.55rem;}
     /* 40px floor for thumbs. */
-    .filters button,.filters a{min-height:40px;align-items:center;}
+    .filters button,.filters a,.views button,.views a{min-height:40px;align-items:center;}
     .find input{padding:.7rem 0;min-height:40px;} }
 
   /* ── Artifacts ────────────────────────────────────────────────────────────
@@ -1336,7 +1345,7 @@
     .work-heading{margin-bottom:1.2rem;padding-bottom:1rem;}
     .mobile-signals:has(.feed){display:block;margin:3rem 0;padding:1.5rem 0;border-top:1px dotted var(--line);border-bottom:1px dotted var(--line);}
     .mobile-signals .sig{aspect-ratio:16/8;max-height:300px;}
-    .filters button,.filters a{min-height:44px;}
+    .filters button,.filters a,.views button,.views a{min-height:44px;}
     .cs-top a,.cs-top button{min-height:44px;}
   }
   @media(max-width:600px){
@@ -1414,13 +1423,12 @@
   .layout.focus .proj:not(.feat){display:none;}
   body:has(.layout.focus) .find,body:has(.layout.focus) .filters{display:none;}
   .proj .lede{display:none;}
-  .layout.focus .proj .lede{display:block;font-family:var(--serif);font-size:clamp(1rem,.9rem + .3vw,1.16rem);line-height:1.5;max-width:60ch;margin:.9rem 0 0;color:var(--prose-ink,var(--ink));text-wrap:pretty;}
-  .more{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;margin-top:clamp(3rem,6vw,5rem);padding-top:1.4rem;border-top:1px dotted var(--line);font-size:.86rem;}
-  .more button{font:inherit;color:var(--ink);background:none;border:1px solid var(--line);min-height:36px;padding:0 .9rem;cursor:pointer;}
-  .more button:hover{background:var(--sw1,rgba(127,127,127,.12));}
-  .more a{color:var(--sw4);text-decoration:none;}
-  .more a:hover{color:var(--ink);}
-  .layout:not(.focus) ~ .more button{display:none;}
+  /* Hierarchy in focus: the title leads, the role line labels it, the paragraph reads quieter. */
+  .layout.focus .proj.feat .c1 .t{font-size:clamp(1.36rem,1.05rem + .9vw,1.9rem);line-height:1.18;letter-spacing:-.01em;color:var(--ink);text-wrap:balance;}
+  .layout.focus .proj.feat .c1 .m{display:block;margin-top:.55rem;}
+  .layout.focus .proj .lede{display:block;font-family:var(--serif);font-size:clamp(.96rem,.9rem + .15vw,1.04rem);line-height:1.55;max-width:58ch;margin:1.1rem 0 0;color:var(--sw3);text-wrap:pretty;}
+  .views{display:grid;grid-template-columns:auto auto 1fr;gap:.26rem;margin:0;padding:0;}
+  .views a{justify-self:end;}
   .layout.focus .proj .lede .k{display:block;font-family:var(--sans,inherit);font-size:.72rem;letter-spacing:.02em;color:var(--sw4);margin-bottom:.45rem;}
   .focus-only{display:none;}
   body:has(.layout.focus) .focus-only{display:flex;}
@@ -1455,6 +1463,13 @@ document.documentElement.className+=' js';
       <section class="statement">
         <p>Renaise is a creative director working from web to world<a class="fnref sm" id="fnref1" href="#fn1" aria-describedby="fn1"><sup>[&#8202;1&#8202;]</sup></a>: identity, product and data visualization for new technology to new productions.</p>
       </section>
+      <!-- Views (2026-12-01): Selected shows the three focus projects; All work opens the grid
+           with its search + filters. Porto Rocha-style: the switch lives in the rail. -->
+      <nav class="views" aria-label="View">
+        <button type="button" data-view="sel" aria-pressed="true">Selected<span class="n">3</span></button>
+        <button type="button" data-view="all" aria-pressed="false">All work<span class="n" id="allN"></span></button>
+        <a href="https://lore.renaise.com">Lore <span aria-hidden="true">↗</span></a>
+      </nav>
       <!-- Filters the work grid in place. Hidden without JS, since a search field that
            cannot search is worse than no field. -->
       <form class="find" role="search" onsubmit="return false">
@@ -1579,7 +1594,6 @@ document.documentElement.className+=' js';
       </div>
       </div>
       <p class="none" id="none" hidden>Nothing matches that.</p>
-      <div class="more" id="more"><button type="button" id="seeall">See all work</button><a href="https://lore.renaise.com">Every project in order, on Lore <span aria-hidden="true">↗</span></a></div>
     </section>
 
     <div class="mobile-signals" id="mobile-signals"></div>
@@ -3447,12 +3461,19 @@ document.addEventListener('input',function(e){
 })();
 </script>
 <script>
-// "See all work" opens the full grid in place; #all in the URL opens it on load.
+// Rail views: Selected (the three focus projects) or All work (the full grid, search + filters).
+// #all in the URL opens All work on load.
 (function(){
-  var l=document.getElementById('layout'),b=document.getElementById('seeall'); if(!l||!b) return;
-  function all(){ l.classList.remove('focus'); }
-  if(location.hash==='#all') all();
-  b.addEventListener('click',function(){ all(); history.replaceState(null,'','#all'); });
+  var l=document.getElementById('layout'),bs=document.querySelectorAll('.views [data-view]'); if(!l||!bs.length) return;
+  var n=document.querySelector('.filters [data-cat="all"] .n'),an=document.getElementById('allN');
+  if(n&&an) an.textContent=n.textContent;
+  function set(v,push){
+    l.classList.toggle('focus',v==='sel');
+    bs.forEach(function(b){ b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===v)); });
+    if(push) history.replaceState(null,'',v==='all'?'#all':location.pathname+location.search);
+  }
+  if(location.hash==='#all') set('all',false);
+  bs.forEach(function(b){ b.addEventListener('click',function(){ set(b.getAttribute('data-view'),true); window.scrollTo({top:0}); }); });
 })();
 </script>
 </body>
