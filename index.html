@@ -12,12 +12,12 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/icon-dark-16.png" media="(prefers-color-scheme:dark)" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 <meta name="theme-color" content="#161718" />
-<meta name="description" content="Renaise Kim is a creative director in Brooklyn. She turns research and technical data into identities, launch sites, interactive charts and films for AI companies." />
+<meta name="description" content="Renaise Kim is a creative director working from web to world: identity, product and data visualization for new technology to new productions." />
 <link rel="canonical" href="https://renaise.com/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://renaise.com/" />
 <meta property="og:title" content="Renaise · Portfolio" />
-<meta property="og:description" content="Renaise Kim is a creative director in Brooklyn. She turns research and technical data into identities, launch sites, interactive charts and films for AI companies." />
+<meta property="og:description" content="Renaise Kim is a creative director working from web to world: identity, product and data visualization for new technology to new productions." />
 <!-- Moving social card (2026-11-25): the globe alone, turning, its center tile highlighted. Made by
      scripts/og-globe.mjs from the live globe. X, LinkedIn + iMessage show the first frame only. -->
 <meta property="og:image" content="https://renaise.com/assets/og-globe.gif?v=1" />
@@ -31,7 +31,7 @@
 <meta property="og:video:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Renaise · Portfolio" />
-<meta name="twitter:description" content="Renaise Kim is a creative director in Brooklyn. She turns research and technical data into identities, launch sites, interactive charts and films for AI companies." />
+<meta name="twitter:description" content="Renaise Kim is a creative director working from web to world: identity, product and data visualization for new technology to new productions." />
 <meta name="twitter:image" content="https://renaise.com/assets/og-globe.gif?v=1" />
 <meta name="twitter:image:alt" content="A turning globe of Renaise's project images, the image at its center highlighted." />
 <script type="application/ld+json">
@@ -1408,6 +1408,22 @@
     .cs-sec p{line-height:1.4;}
     .c1 .t{font-size:1.15rem;}
   }
+  /* Focus (2026-12-01): three projects, full width, each with a plain line on what was done.
+     The rest of the work, and the search + filters that serve it, wait behind "See all work". */
+  .layout.focus{grid-template-columns:minmax(0,1fr);row-gap:clamp(4rem,7vw,6.5rem);}
+  .layout.focus .proj:not(.feat){display:none;}
+  body:has(.layout.focus) .find,body:has(.layout.focus) .filters{display:none;}
+  .proj .lede{display:none;}
+  .layout.focus .proj .lede{display:block;font-family:var(--serif);font-size:clamp(1rem,.9rem + .3vw,1.16rem);line-height:1.5;max-width:60ch;margin:.9rem 0 0;color:var(--prose-ink,var(--ink));text-wrap:pretty;}
+  .more{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;margin-top:clamp(3rem,6vw,5rem);padding-top:1.4rem;border-top:1px dotted var(--line);font-size:.86rem;}
+  .more button{font:inherit;color:var(--ink);background:none;border:1px solid var(--line);min-height:36px;padding:0 .9rem;cursor:pointer;}
+  .more button:hover{background:var(--sw1,rgba(127,127,127,.12));}
+  .more a{color:var(--sw4);text-decoration:none;}
+  .more a:hover{color:var(--ink);}
+  .layout:not(.focus) ~ .more button{display:none;}
+  .layout.focus .proj .lede .k{display:block;font-family:var(--sans,inherit);font-size:.72rem;letter-spacing:.02em;color:var(--sw4);margin-bottom:.45rem;}
+  .focus-only{display:none;}
+  body:has(.layout.focus) .focus-only{display:flex;}
 </style>
 <script>
 // Runs before first paint: resolves the theme so the page never flashes the wrong one.
@@ -1437,7 +1453,7 @@ document.documentElement.className+=' js';
     <aside class="side">
       <h1 class="brand-h1"><a class="brand" href="https://lore.renaise.com" aria-label="Renaise · Lore, the work in order"><span class="sig-mk" aria-hidden="true"></span><span class="sr">Renaise · Portfolio</span></a></h1>
       <section class="statement">
-        <p>Renaise Kim is a creative director in Brooklyn. She turns research and technical data into identities, launch sites, interactive charts and films for AI companies. She led the identity and launch site for Idler, was the founding designer at FLORA and lead product designer at SOOT, and runs Studio Artifice, a brand + product design studio.</p>
+        <p>Renaise is a creative director working from web to world<a class="fnref sm" id="fnref1" href="#fn1" aria-describedby="fn1"><sup>[&#8202;1&#8202;]</sup></a>: identity, product and data visualization for new technology to new productions.</p>
       </section>
       <!-- Filters the work grid in place. Hidden without JS, since a search field that
            cannot search is worse than no field. -->
@@ -1473,17 +1489,31 @@ document.documentElement.className+=' js';
 
     <main class="wrap">
     <section class="card" id="work" aria-label="Work">
-      <div class="layout">
+      <div class="work-heading focus-only"><h2>Three websites</h2><span>Each one makes something technical easy to read</span></div>
+      <div class="layout focus" id="layout">
       
-
-      <a class="proj" data-slug="osmosis" data-cat="identity website" href="https://studioartifice.com/work/osmosis/">
+      <a class="proj feat" data-slug="idler" data-cat="identity website" href="https://studioartifice.com/work/idler/">
+        <div class="media" aria-hidden="true" style="--poster:url(/stage/idler/profile-2560.jpg)"><video class="cover fill" data-free src="/stage/idler/profile.mp4?v=11" muted loop playsinline preload="none" poster="/stage/idler/profile-2560.jpg" aria-label="Idler’s Skill Profile morphing through the six models, then the Shell turning, the brand’s cube of shape units"></video><img class="sys" src="/stage/idler/shell-card.jpg" alt="" loading="lazy"><span class="tag">Identity + Website</span></div>
+        <div class="cols"><div class="c0"><span class="nmw"><b>Idler</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/idler.svg);--r:5.142;--lw:5.349em"></span></span><span class="yr">2026</span></div><div class="c1"><span class="t">Identity + Launch Site for an AI Research Company</span><br><span class="m">Brand Designer</span><p class="lede"><span class="k">01 · Research data, made readable</span>Designed the identity and launch site for an AI research company. The site shows where each task came from and how results are graded, and six geometric units draw both the mark and the leaderboards, skill profiles and cost charts. Launched at idler.ai after two two-week sprints.</p></div></div>
+      </a>
+      <a class="proj feat" data-slug="osmosis" data-cat="identity website" href="https://studioartifice.com/work/osmosis/">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/osmosis/cover@2x.webp)"><video class="cover fill" src="/stage/osmosis/cover.mp4?v=loop" muted loop playsinline preload="none" poster="/stage/osmosis/cover@2x.webp" aria-label="osmosis.ai, running from the landing through to the platform sections"></video><img class="sys" src="/stage/osmosis/system.jpg" alt="" loading="lazy"><span class="tag">Identity + Website</span></div>
-        <div class="cols"><div class="c0"><span class="nmw"><b>Osmosis</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/osmosis.svg);--r:5.12;--lw:5.508em"></span></span><span class="yr">2025</span></div><div class="c1"><span class="t">An Identity for Task-Specific AI</span><br><span class="m">Brand Designer</span></div></div>
+        <div class="cols"><div class="c0"><span class="nmw"><b>Osmosis</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/osmosis.svg);--r:5.12;--lw:5.508em"></span></span><span class="yr">2025</span></div><div class="c1"><span class="t">An Identity for Task-Specific AI</span><br><span class="m">Brand Designer</span><p class="lede"><span class="k">02 · A technical company, explained plainly</span>Brand designer on the identity and website for an AI company that builds task-specific models. Osmosis described itself in training jargon, so the site explains it without that. Live at osmosis.ai, across the deck, site and product.</p></div></div>
+      </a>
+      <a class="proj feat" data-slug="aputure" data-cat="website" href="https://studioartifice.com/work/industrial-lighting/">
+        <div class="media" aria-hidden="true" style="--poster:url(/stage/aputure/cover-motion.jpg)"><video class="cover fill" data-free muted loop playsinline preload="none" poster="/stage/aputure/cover-motion.jpg" aria-label="The live aputure.com homepage running through its hero carousel: STORM CS32, Sidus Link Pro, NOVA 9° 2x1"><source src="/stage/aputure/cover-motion.webm" type="video/webm"><source src="/stage/aputure/cover-motion.mp4" type="video/mp4"></video><img class="sys" src="/stage/aputure/after-v2.jpg" alt="" loading="lazy"><span class="tag">Website</span></div>
+        <div class="cols"><div class="c0"><span class="nmw"><b>Aputure</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/aputure.svg);--r:4.047;--lw:4.699em"></span></span><span class="yr">2024</span></div><div class="c1"><span class="t">A Website for a Global Lighting Catalog</span><br><span class="m">Art Director + Designer</span><p class="lede"><span class="k">03 · One site, every market</span>Art director and designer of Aputure's global website. Cinema-ratio heroes show the lights on set, with buy, rent, download and partner one click away. One set of templates runs every market, so a new market is a translation.</p></div></div>
       </a>
       <a class="proj" data-slug="soot" data-cat="interface" href="/work/soot/">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/soot/cover@2x.webp)"><video class="cover fill" src="/stage/soot/cover.mp4" muted loop playsinline preload="none" poster="/stage/soot/cover@2x.webp"></video><img class="sys" src="/stage/soot/system.jpg" alt="" loading="lazy"><span class="tag">Interface</span></div>
         <div class="cols"><div class="c0"><span class="nmw"><b>SOOT</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/soot.svg);--r:3.775;--lw:4.553em"></span></span><span class="yr">2024–25</span></div><div class="c1"><span class="t">A Library Organized by Visual Similarity</span><br><span class="m">Lead Product Designer</span></div></div>
       </a>
+      <a class="proj" data-slug="depictions-of-original-sin" data-cat="irl" href="https://studioartifice.com/work/flowafx/">
+        <div class="media" aria-hidden="true" style="--poster:url(/stage/depictions-of-original-sin/film-loop.jpg)"><video class="cover fill" src="/stage/depictions-of-original-sin/film-loop.mp4" muted loop playsinline preload="none" poster="/stage/depictions-of-original-sin/film-loop.jpg" aria-label="The Depictions of Original Sin: five shots, one from each part of the film"></video><img class="sys" src="/stage/depictions-of-original-sin/be-water.jpg" alt="" loading="lazy"><span class="tag">Production</span></div>
+        <div class="cols"><div class="c0"><span class="nmw"><b>Google Labs (Flow)</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/depictions-of-original-sin.svg);--r:6.849;--lw:7.102em"></span></span><span class="yr">2025</span></div><div class="c1"><span class="t">AI Film Screening with Flow x Artifice</span><br><span class="m">Creative Director</span></div></div>
+      </a>
+      
+
       <a class="proj" data-slug="flora" data-cat="interface" href="/flora/">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/flora/cover@2x.webp)"><video class="cover fill" src="/stage/flora/cover.mp4?v=loop" muted loop playsinline preload="none" poster="/stage/flora/cover@2x.webp" aria-label="FLORA, the home screen moving into the canvas"></video><img class="sys" src="/stage/flora/system.jpg" alt="" loading="lazy"><span class="tag">Interface</span></div>
         <div class="cols"><div class="c0"><span class="nmw"><b>FLORA</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/flora.svg?v=2);--r:6.2917;--lw:7.086em"></span></span><span class="yr">2024</span></div><div class="c1"><span class="t">A Node Canvas for AI Image + Video Models</span><br><span class="m">Founding Designer</span></div></div>
@@ -1491,14 +1521,6 @@ document.documentElement.className+=' js';
       <a class="proj" data-slug="maestro" data-cat="interface" href="/maestro/">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/maestro/cover.jpg)"><video class="cover fill" src="/stage/maestro/cover.mp4?v=2" muted loop playsinline preload="none" poster="/stage/maestro/cover.jpg" aria-label="The Maestro identity motion board: the website, cards, a pass and slides building in"></video><img class="sys" src="/stage/maestro/hover.jpg" alt="" loading="lazy"><span class="tag">Interface</span></div>
         <div class="cols"><div class="c0"><span class="nmw glyph"><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/maestro-mark.svg);--r:1.479"></span><b>Maestro</b></span><span class="yr">2026</span></div><div class="c1"><span class="t">Programming + Membership in One Product</span><br><span class="m">Design Lead</span></div></div>
-      </a>
-      <a class="proj" data-slug="aputure" data-cat="website" href="https://studioartifice.com/work/industrial-lighting/">
-        <div class="media" aria-hidden="true" style="--poster:url(/stage/aputure/cover-motion.jpg)"><video class="cover fill" data-free muted loop playsinline preload="none" poster="/stage/aputure/cover-motion.jpg" aria-label="The live aputure.com homepage running through its hero carousel: STORM CS32, Sidus Link Pro, NOVA 9° 2x1"><source src="/stage/aputure/cover-motion.webm" type="video/webm"><source src="/stage/aputure/cover-motion.mp4" type="video/mp4"></video><img class="sys" src="/stage/aputure/after-v2.jpg" alt="" loading="lazy"><span class="tag">Website</span></div>
-        <div class="cols"><div class="c0"><span class="nmw"><b>Aputure</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/aputure.svg);--r:4.047;--lw:4.699em"></span></span><span class="yr">2024</span></div><div class="c1"><span class="t">A Website for a Global Lighting Catalog</span><br><span class="m">Art Director + Designer</span></div></div>
-      </a>
-      <a class="proj" data-slug="depictions-of-original-sin" data-cat="irl" href="https://studioartifice.com/work/flowafx/">
-        <div class="media" aria-hidden="true" style="--poster:url(/stage/depictions-of-original-sin/film-loop.jpg)"><video class="cover fill" src="/stage/depictions-of-original-sin/film-loop.mp4" muted loop playsinline preload="none" poster="/stage/depictions-of-original-sin/film-loop.jpg" aria-label="The Depictions of Original Sin: five shots, one from each part of the film"></video><img class="sys" src="/stage/depictions-of-original-sin/be-water.jpg" alt="" loading="lazy"><span class="tag">Production</span></div>
-        <div class="cols"><div class="c0"><span class="nmw"><b>Google Labs (Flow)</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/depictions-of-original-sin.svg);--r:6.849;--lw:7.102em"></span></span><span class="yr">2025</span></div><div class="c1"><span class="t">AI Film Screening with Flow x Artifice</span><br><span class="m">Creative Director</span></div></div>
       </a>
       <a class="proj" data-slug="biota" data-cat="interface" href="/biota/">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/biota/cover.jpg)"><video class="cover fill" src="/stage/biota/cover.mp4" muted loop playsinline preload="none" poster="/stage/biota/cover.jpg" aria-label="BIOTA M1 prototype: the feed, the compose screen with its tone presets, and a profile mid-generation"></video><img class="sys" src="/stage/biota/app-store.jpg" alt="" loading="lazy"><span class="tag">Interface</span></div>
@@ -1515,10 +1537,6 @@ document.documentElement.className+=' js';
       <a class="proj" data-slug="the-artifact-index" data-cat="interface" href="https://index.artificenyc.org">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/the-artifact-index/cover.jpg)"><video class="cover fill" src="/stage/the-artifact-index/cover.mp4" muted loop playsinline preload="none" poster="/stage/the-artifact-index/cover.jpg"></video><img class="sys" src="/stage/the-artifact-index/system.jpg" alt="" loading="lazy"><span class="tag">Interface</span></div>
         <div class="cols"><div class="c0"><span class="nmw glyph"><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/artifice-glyph.svg);--r:1.873"></span><b>The Artifact Index</b></span><span class="yr">2026</span></div><div class="c1"><span class="t">An Archive of Creative Process</span><br><span class="m">Creative Director</span></div></div>
-      </a>
-      <a class="proj" data-slug="idler" data-cat="identity website" href="https://studioartifice.com/work/idler/">
-        <div class="media" aria-hidden="true" style="--poster:url(/stage/idler/profile-2560.jpg)"><video class="cover fill" data-free src="/stage/idler/profile.mp4?v=11" muted loop playsinline preload="none" poster="/stage/idler/profile-2560.jpg" aria-label="Idler’s Skill Profile morphing through the six models, then the Shell turning, the brand’s cube of shape units"></video><img class="sys" src="/stage/idler/shell-card.jpg" alt="" loading="lazy"><span class="tag">Identity + Website</span></div>
-        <div class="cols"><div class="c0"><span class="nmw"><b>Idler</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/idler.svg);--r:5.142;--lw:5.349em"></span></span><span class="yr">2026</span></div><div class="c1"><span class="t">Identity + Launch Site for an AI Research Company</span><br><span class="m">Brand Designer</span></div></div>
       </a>
       <a class="proj" data-slug="artifice-brand" data-cat="identity" href="https://brand.artificenyc.org">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/artifice-brand/cover.jpg)"><video class="cover fill" src="/stage/artifice-brand/cover.mp4" muted loop playsinline preload="none" poster="/stage/artifice-brand/cover.jpg" aria-label="The Artifice marks turning: the WHITEBOX hexagon and the BLACKBOX asterisk"></video><img class="sys" src="/stage/artifice-brand/system.jpg" alt="" loading="lazy"><span class="tag">Identity</span></div>
@@ -1562,6 +1580,7 @@ document.documentElement.className+=' js';
       </div>
       </div>
       <p class="none" id="none" hidden>Nothing matches that.</p>
+      <div class="more" id="more"><button type="button" id="seeall">See all work</button><a href="https://lore.renaise.com">Every project in order, on Lore <span aria-hidden="true">↗</span></a></div>
     </section>
 
     <div class="mobile-signals" id="mobile-signals"></div>
@@ -1629,6 +1648,12 @@ document.documentElement.className+=' js';
       </div>
     </section>
       <footer class="notes">
+        <div class="note" id="fn1">
+          <a class="mk" href="#fnref1" aria-label="Back to the statement">[&#8202;1&#8202;]</a>
+          <div class="note-b">
+            <p>Web to world: a project starts as a website or an interface and ends as a physical installation.</p>
+          </div>
+        </div>
         <div class="note" id="fn2">
           <a class="mk" href="#fnref2" aria-label="Back to the wordmark">[&#8202;2&#8202;]</a>
           <div class="note-b">
@@ -2177,7 +2202,7 @@ window.__up2x=function(u){ var b=String(u).split('?')[0]; return (window.__UP2X&
   // `order` maps slug -> rank. Unknown slugs sink to the bottom in their
   // authored order, so a project absent from the store is never dropped.
   function apply(order){
-    var featured=['osmosis','soot'];   // Idler moved to the middle of the grid (2026-11-24)
+    var featured=['idler','osmosis','aputure'];   // the three focus websites lead (2026-12-01)
     var items=[].slice.call(layout.querySelectorAll('.proj'));
     if(!items.length) return;
     var ranked=items.map(function(el,i){
@@ -3420,6 +3445,15 @@ document.addEventListener('input',function(e){
   side.addEventListener('scroll',fade,{passive:true});
   if(window.ResizeObserver) new ResizeObserver(fade).observe(side);
   window.addEventListener('resize',fade); fade();
+})();
+</script>
+<script>
+// "See all work" opens the full grid in place; #all in the URL opens it on load.
+(function(){
+  var l=document.getElementById('layout'),b=document.getElementById('seeall'); if(!l||!b) return;
+  function all(){ l.classList.remove('focus'); }
+  if(location.hash==='#all') all();
+  b.addEventListener('click',function(){ all(); history.replaceState(null,'','#all'); });
 })();
 </script>
 </body>
