@@ -15,7 +15,7 @@ re-synced and diffed rather than remembered.
 import json, re, sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SECTIONS = [("problem", "Problem"), ("process", "Process"),
+SECTIONS = [("problem", "Context"), ("process", "Process"),
             ("solution", "Solution"), ("impact", "Impact")]
 
 def esc(t):

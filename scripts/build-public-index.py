@@ -55,7 +55,7 @@ def case_study(slug, record):
         paragraphs = "".join(f"<p>{esc(p.strip())}</p>"
                              for p in record.get(field, "").splitlines() if p.strip())
         if paragraphs:
-            body.append(f"<section><h2>{field.title()}</h2>{paragraphs}</section>")
+            body.append(f"<section><h2>{'Context' if field == 'problem' else field.title()}</h2>{paragraphs}</section>")
     heading = f"<p>{esc(claim)}</p>" if claim and claim != title else ""
     summary = record.get("hook") or claim or title
     return page(title, path, summary, f'''<article>
