@@ -73,7 +73,7 @@ for slug in SLUGS:
 
 outputs = {}
 links = []
-llms = ["# Renaise Kim", "", "> Selected public portfolio work by Renaise Kim, brand + product designer.", "",
+llms = ["# Renaise Kim", "", "> Selected public portfolio work by Renaise Kim, creative director.", "",
         "[Public work index](https://renaise.com/work/) · [Interactive portfolio](https://renaise.com/)", "", "## Public case studies", ""]
 for slug in SLUGS:
     record = records[slug]
@@ -86,7 +86,7 @@ for slug in SLUGS:
                  f'<span>{esc(claim)} · {esc(record["role"])}</span></li>')
     llms.append(f"- [{title}]({SITE}{path}): {claim}. Role: {record['role']}.")
 outputs["work/index.html"] = page("Public work", "/work/", "Public case studies by Renaise Kim.",
-    "<h1>Public work</h1><p>Case studies by Renaise Kim, brand + product designer.</p><ul>"
+    "<h1>Public work</h1><p>Case studies by Renaise Kim, creative director.</p><ul>"
     + "\n".join(links) + "</ul>")
 outputs["llms.txt"] = "\n".join(llms)+"\n"
 outputs["sitemap.xml"] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(

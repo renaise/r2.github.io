@@ -4,7 +4,7 @@
 <link rel="alternate" type="text/plain" title="Public portfolio index" href="/llms.txt">
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Renaise · Portfolio</title>
+<title>Renaise Kim · Creative Director</title>
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png" media="(prefers-color-scheme:light)" />
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/icon-16.png" media="(prefers-color-scheme:light)" />
@@ -12,17 +12,17 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/icon-dark-16.png" media="(prefers-color-scheme:dark)" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 <meta name="theme-color" content="#161718" />
-<meta name="description" content="Renaise Kim is a creative director working from web to world: identity, product and data visualization for new technology to new productions." />
+<meta name="description" content="Renaise Kim is a creative director in Brooklyn. Identity, websites + data visualization for technology companies, including Idler, Osmosis + Aputure." />
 <link rel="canonical" href="https://renaise.com/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://renaise.com/" />
-<meta property="og:title" content="Renaise · Portfolio" />
-<meta property="og:description" content="Renaise Kim is a creative director working from web to world: identity, product and data visualization for new technology to new productions." />
+<meta property="og:title" content="Renaise Kim · Creative Director" />
+<meta property="og:description" content="Renaise Kim is a creative director in Brooklyn. Identity, websites + data visualization for technology companies, including Idler, Osmosis + Aputure." />
 <!-- Moving social card (2026-11-25): the globe alone, turning, its center tile highlighted. Made by
      scripts/og-globe.mjs from the live globe. X, LinkedIn + iMessage show the first frame only. -->
 <meta property="og:image" content="https://renaise.com/assets/og-globe.gif?v=1" />
 <meta property="og:image:type" content="image/gif" />
-<meta property="og:image:alt" content="A turning globe of Renaise's project images, the image at its center highlighted." />
+<meta property="og:image:alt" content="A turning globe of Renaise Kim's project images, with the image at its center highlighted." />
 <meta property="og:image:width" content="800" />
 <meta property="og:image:height" content="420" />
 <meta property="og:video" content="https://renaise.com/assets/og-globe.mp4?v=1" />
@@ -30,13 +30,13 @@
 <meta property="og:video:width" content="1200" />
 <meta property="og:video:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Renaise · Portfolio" />
-<meta name="twitter:description" content="Renaise Kim is a creative director working from web to world: identity, product and data visualization for new technology to new productions." />
+<meta name="twitter:title" content="Renaise Kim · Creative Director" />
+<meta name="twitter:description" content="Renaise Kim is a creative director in Brooklyn. Identity, websites + data visualization for technology companies, including Idler, Osmosis + Aputure." />
 <meta name="twitter:image" content="https://renaise.com/assets/og-globe.gif?v=1" />
-<meta name="twitter:image:alt" content="A turning globe of Renaise's project images, the image at its center highlighted." />
+<meta name="twitter:image:alt" content="A turning globe of Renaise Kim's project images, with the image at its center highlighted." />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Renaise Kim","url":"https://renaise.com/",
- "jobTitle":"Designer","email":"mailto:krenaise@gmail.com",
+ "jobTitle":"Creative Director","address":{"@type":"PostalAddress","addressLocality":"Brooklyn","addressRegion":"NY","addressCountry":"US"},"email":"mailto:krenaise@gmail.com",
  "sameAs":["https://www.linkedin.com/in/renaise-kim-408641123","https://www.are.na/renaise/channels",
            "https://www.figma.com/design/XMjbHq7OsxQTjdlMJBrMzQ/RENAISE---LAB---STAGE--Public-?node-id=0-1&t=NlN41DV5NRkYTlwR-1","https://github.com/renaise"]}
 </script>
@@ -1390,6 +1390,7 @@
      Project Deck gate reach 44px on phones. */
   .cv .lbl{font-size:.72rem;letter-spacing:0;text-transform:none;border-radius:999px;padding:.3rem .6rem;}
   .art .src{font-size:.72rem;letter-spacing:0;text-transform:none;}
+  .art .kd{display:block;color:var(--sw4);font-size:.72rem;margin-top:.15rem;}  /* what the artifact is */
   .cv .sub{font-size:.72rem;letter-spacing:0;text-transform:none;}
   @media(max-width:900px){ .cs-gate input,.cs-gate button{height:44px;} }
   /* Phone contact row, in the header under the statement: words, not bare icons, set like the
@@ -1614,6 +1615,7 @@ document.documentElement.className+=' js';
     <section class="card" id="artifacts">
       <div class="cv">
         <div class="sec">
+          <div class="lbl">Artifacts</div>
           <div class="arts" id="arts"></div>
         </div>
       </div>
@@ -2117,21 +2119,23 @@ window.__up2x=function(u){ var b=String(u).split('?')[0]; return (window.__UP2X&
     // The Shell and the instrument that plays it sit side by side.
     // shell.mp4 must be the full 30fps turn (348 frames, 11.6s, rendered on dark = already the
     // negative). A 6-frame 2fps re-render shipped 2026-11-23 and read as jitter; check nb_frames.
+    // 2026-12-01: the render was not a closed loop (it ended mid-spin and restarted near still, a
+    // snap every 11.6s). Now 318 frames: the last 1s crossfades into the first, seam diff 0.96 vs 18.
     // Square video in a 4:3 tile: contain, never cover (cover cut the cube's top + bottom).
     // bg is the render's own ground (#101010), so it still reads full bleed.
-    {fit:'contain',pad:'0',pos:'50% 50%',s:'idler',n:'The Shell',src:'idler/art/shell.mp4?v=6',bg:'#101010',madeIn:'Vector',madeUrl:'https://artifactory-vector.pages.dev/',w:1680,h:1680,cap:"I drew the Shell in Vector, the browser tool I built to draw with Idler's six units."},
+    {fit:'contain',pad:'0',pos:'50% 50%',s:'idler',n:'The Shell',k:'Animated mark',src:'idler/art/shell.mp4?v=7',bg:'#101010',madeIn:'Vector',madeUrl:'https://artifactory-vector.pages.dev/',w:1680,h:1680,cap:"I drew the Shell in Vector, the browser tool I built to draw with Idler's six units."},
     // Every tile is framed the same way (2026-11-24): contained edge to edge (nothing cropped), centered, on a
     // ground that matches its own edges. Set it here, not per tile.
     // The humanoid: Studio Artifice's brand figure under a heat camera, live at
     // studioartifice.com/home/figure. It sits beside the Shell, where Vector used to.
-    {fit:'contain',pad:'0',pos:'50% 50%',s:'studio-artifice',n:'Humanoid',src:'studio-artifice/art/figure.mp4',bg:'#000',url:'https://studioartifice.com/home/figure',after:'idler',w:1200,h:1200,cap:"I put Studio Artifice's figure under a heat camera. It stands on the studio's home page."},
+    {fit:'contain',pad:'0',pos:'50% 50%',s:'studio-artifice',n:'Humanoid',k:'Brand figure',src:'studio-artifice/art/figure.mp4',bg:'#000',url:'https://studioartifice.com/home/figure',after:'idler',w:1200,h:1200,cap:"I put Studio Artifice's figure under a heat camera. It stands on the studio's home page."},
     // Whole (Round 14): full vertical travel, contained on its own black; the clip's left edge sits on the tile's.
-    {fit:'contain',pad:'0',pos:'50% 50%',s:'biota',n:'Symbiota',src:'biota/art/fish-whole.mp4',bg:'#000',w:1608,h:1520,cap:"Biota's welcome: a fish I lit to glow in black water, shown whole and at 2x."},
-    {fit:'contain',pad:'0',pos:'50% 50%',s:'the-artifact-index',n:'SCI + FI',src:'the-artifact-index/art/objects.webp',w:1400,h:834,cap:"Two objects from The Artifact Index, the archive I built to tie each artifact to its makers."},
+    {fit:'contain',pad:'0',pos:'50% 50%',s:'biota',n:'Symbiota',k:'Welcome animation',src:'biota/art/fish-whole.mp4',bg:'#000',w:1608,h:1520,cap:"Biota's welcome: a fish I lit to glow in black water, shown whole and at 2x."},
+    {fit:'contain',pad:'0',pos:'50% 50%',s:'the-artifact-index',n:'SCI + FI',k:'3D objects',src:'the-artifact-index/art/objects.webp',w:1400,h:834,cap:"Two objects from The Artifact Index, the archive I built to tie each artifact to its makers."},
     // Deliberate crop: 16:9 into the 4:3 tile shows x 12.5-87.5%; the two objects never leave x 23-77%.
-    {fit:'contain',pad:'0',pos:'50% 50%',s:'artifice-brand',n:'Primitives',src:'artifice-brand/plate.mp4',bg:'#000',w:2560,h:1440,cap:"Two primitives from the identity I made for Artifice NYC, turning on carbon."},
+    {fit:'contain',pad:'0',pos:'50% 50%',s:'artifice-brand',n:'Primitives',k:'Identity forms',src:'artifice-brand/plate.mp4',bg:'#000',w:2560,h:1440,cap:"Two primitives from the identity I made for Artifice NYC, turning on carbon."},
     // The rail scrolls: its top and bottom fade, so a passing thumbnail never reads as a cut.
-    {fit:'contain',pad:'0',pos:'50% 50%',s:'soot',n:'Spaces rail',src:'soot/art/rail.mp4',bg:'#E9E9E9',fade:1,w:960,h:720,cap:"The Spaces rail from SOOT, the library I designed to keep files together by how they look."},
+    {fit:'contain',pad:'0',pos:'50% 50%',s:'soot',n:'Spaces rail',k:'Interface motion',src:'soot/art/rail.mp4',bg:'#E9E9E9',fade:1,w:960,h:720,cap:"The Spaces rail from SOOT, the library I designed to keep files together by how they look."},
   ];
   function esc(t){ return String(t).replace(/[&<>"]/g,function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
@@ -2152,7 +2156,7 @@ window.__up2x=function(u){ var b=String(u).split('?')[0]; return (window.__UP2X&
              : '<img src="'+esc(src)+'" alt="" loading="lazy">')
       + '</div><div class="cap"><span class="nm">'+esc(a.n)+'</span>'
       // One kind of fact per line: the object, then the project it came from + year.
-      + '<span class="src"><span class="num">'+(LIST.indexOf(a)<9?'0':'')+(LIST.indexOf(a)+1)+'</span>'+esc(r.name)+' &middot; '+esc(String(r.year).slice(0,4))+'</span></div>';
+      + '<span class="src"><span class="num">'+(LIST.indexOf(a)<9?'0':'')+(LIST.indexOf(a)+1)+'</span>'+esc(r.name)+' &middot; '+esc(String(r.year).slice(0,4))+'</span>'+(a.k?'<span class="kd">'+esc(a.k)+'</span>':'')+'</div>';
     el.__text=(a.n+' '+r.name+' '+r.year+' '+(a.madeIn||'')).toLowerCase();
     box.appendChild(el); return el;
   });
