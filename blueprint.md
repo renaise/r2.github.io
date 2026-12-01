@@ -32,3 +32,5 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-11-18: Cut portfolio copy to concrete work: rewrote introduction, 18 project titles/hooks + three lead case studies; preserved attribution, status + links.
 
 - 2026-11-25: Added the deck’s silent looping Maestro staff demo to the public case study using footage of the public prototype.
+
+- 2026-12-01: Homepage focus for OpenAI CD (Data + Interactive Visualization, NYC): three websites lead (Idler, Osmosis, Aputure) with labeled plain lines; other 18 behind "See all work" (#all); search/filters hidden until then. Statement = original form, "creative director". Globe + logotype open lore.renaise.com. Live 187f788.
