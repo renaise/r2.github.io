@@ -1448,18 +1448,24 @@
   .filters{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:-.4rem;}
   .views{grid-template-columns:repeat(2,max-content) minmax(0,1fr);}
   .layout.focus .proj .lede .k{display:block;font-family:var(--sans,inherit);font-size:.72rem;letter-spacing:.02em;color:var(--sw4);margin-bottom:.45rem;}
-  /* Lore row: one dotted line under the work, sans label, serif line, the out arrow at the end. */
-  .lore-row{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(1.6rem,3vw,3rem);align-items:baseline;
-    margin-top:clamp(3.5rem,6vw,5.5rem);padding:1.1rem 0;border-top:1px dotted var(--line);border-bottom:1px dotted var(--line);
-    color:var(--sw2);text-decoration:none;}
-  .lore-row .lr-t{font-family:var(--sans);font-size:clamp(1.36rem,1.05rem + .9vw,1.9rem);letter-spacing:-.018em;line-height:1.12;color:var(--ink);}
-  .lore-row .lr-d{font-family:var(--serif);font-size:clamp(.96rem,.9rem + .15vw,1.04rem);line-height:1.44;color:var(--sw3);}
-  .lore-row .ar{position:absolute;right:0;top:50%;margin-top:-7px;width:14px;height:14px;color:var(--sw3);transition:transform .2s ease,color .2s ease;}
-  .lore-row .ar svg{display:block;width:100%;height:100%;}
-  .lore-row:hover .ar,.lore-row:focus-visible .ar{color:var(--ink);transform:translate(2px,-2px);}
-  .lore-row:hover .lr-d{color:var(--sw2);}
-  @media(max-width:900px){ .lore-row{grid-template-columns:minmax(0,1fr);row-gap:.35rem;} .lore-row .ar{top:1.6rem;margin-top:0;} }
-  @media(prefers-reduced-motion:reduce){ .lore-row .ar{transition:none;} }
+  /* Rail grid (2026-12-03): four blocks on one left edge, each opened by the same dotted rule:
+     who (mark + statement + view switch), Lore (the globe + its line), contact (links), foot.
+     Links drop from 1.44rem display size to the statement's scale so nothing in the rail
+     outshouts the work. */
+  .feed{gap:0;}
+  .feed-cap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:.6rem;align-items:baseline;
+    padding:.6rem 0 0;border-top:1px dotted var(--line);text-decoration:none;font-family:var(--sans);font-size:.78rem;color:var(--sw3);transition:color .2s;}
+  .feed-cap .fc-t{color:var(--sw2);font-weight:500;}
+  .feed-cap .ar{align-self:center;}
+  .feed-cap:hover,.feed-cap:hover .fc-t{color:var(--ink);}
+  @media(min-width:901px){
+    .acts{grid-template-columns:1fr 1fr;gap:.15rem 1.4rem;padding-top:.6rem;border-top:1px dotted var(--line);}
+    .acts a{font-size:1.02rem;line-height:1.3;letter-spacing:-.01em;padding:.32em 0;margin:0;border:0;border-radius:0;}
+    .acts .foot{margin-top:.9rem;}
+  }
+  /* phone: the globe sits in the page between two rules already, so its line carries no rule of
+     its own, and the next section's top rule closes the block (no doubled seam) */
+  @media(max-width:900px){ .feed-cap{margin-top:.4rem;border-top:0;padding-top:0;} .mobile-signals:has(.feed){border-bottom:0;margin-bottom:0;padding-bottom:2.4rem;} }
   .focus-only{display:none;}
   body:has(.layout.focus) .focus-only{display:flex;}
 </style>
@@ -1495,7 +1501,7 @@ document.documentElement.className+=' js';
       </section>
       <!-- Views (2026-12-01): one primary switch in the rail. Selected = the three focus projects;
            All work = the grid, with search + the category filters as a second row under it.
-           Lore closes the work list (2026-12-03): the whole archive, in order, after the cards. -->
+           Lore lives under the globe (2026-12-03), which opens it. -->
       <nav class="views" aria-label="View">
         <button type="button" data-view="sel" aria-pressed="true">Selected<span class="n">3</span></button>
         <button type="button" data-view="all" aria-pressed="false">All work<span class="n" id="allN"></span></button>
@@ -1522,6 +1528,8 @@ document.documentElement.className+=' js';
         <!-- One recording, no tabs (2026-11-19): the Artifacts/Field tabs are gone; "Artifacts"
              collided with the Artifacts link above, and Moshpit is the one map kept. -->
         <a class="sig" target="_blank" rel="noopener"></a>
+        <!-- Lore's home (2026-12-03): the globe opens Lore, so the line under it says so. -->
+        <a class="feed-cap" href="https://lore.renaise.com"><span class="fc-t">Lore</span><span class="fc-d">All the work in order</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
       </section>
       <div class="acts">
         <a href="mailto:krenaise@gmail.com"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5" width="19" height="14"/><path d="M2.5 5.5 12 13l9.5-7.5"/></svg></span><span class="tx">Email</span> <span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
@@ -1624,9 +1632,6 @@ document.documentElement.className+=' js';
       </div>
       </div>
       <p class="none" id="none" hidden>Nothing matches that.</p>
-      <!-- Lore's home (2026-12-03): the end of the work list, in both views, where a reader who
-           wants more than the cards goes next. It leaves the site, so it carries the arrow. -->
-      <a class="lore-row" href="https://lore.renaise.com"><span class="lr-t">Lore</span><span class="lr-d">All the work in order, on a timeline</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
     </section>
 
     <div class="mobile-signals" id="mobile-signals"></div>
