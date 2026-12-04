@@ -1453,13 +1453,6 @@
      Links drop from 1.44rem display size to the statement's scale so nothing in the rail
      outshouts the work. */
   .feed{gap:0;}
-  /* Lore (2026-12-03): top right of the rail, on the signature's line; the signature opens
-     Lore too, so this names where it goes. */
-  /* .side is sticky (a positioned box), so it already anchors .lore-top; never set it relative. */
-  .lore-top{position:absolute;top:var(--gut);right:var(--gut);height:56px;display:flex;align-items:center;gap:.35rem;
-    font-family:var(--sans);font-size:.78rem;color:var(--sw3);text-decoration:none;transition:color .2s;}
-  .lore-top:hover{color:var(--ink);}
-  .lore-top .ar{width:.62em;height:.62em;}
   /* The globe is as tall as it is wide, so it sits under the switch with no empty band above;
      the rail's spare height goes to the gap before the links. */
   @media(min-width:901px){ .side>.feed{flex:0 0 auto;min-height:0;} .feed .sig{flex:0 0 auto;aspect-ratio:1/1;min-height:0;max-height:none;} }
@@ -1470,9 +1463,20 @@
     .acts a{font-size:1.02rem;line-height:1.3;letter-spacing:-.01em;padding:.32em 0;margin:0;border:0;border-radius:0;}
     .acts .foot{margin-top:.9rem;}
   }
-  @media(max-width:900px){ .mobile-signals:has(.feed){border-bottom:0;margin-bottom:0;} .socials .lore-top{position:static;} }
+  @media(max-width:900px){ .mobile-signals:has(.feed){border-bottom:0;margin-bottom:0;} }
   /* The footnotes' rule starts at the rail like every section rule above it (2026-12-04). */
-  @media(min-width:901px){ .notes{margin-left:calc(-1 * var(--gut));padding-left:var(--gut);} }
+  @media(min-width:901px){ .notes,.sf-row{margin-left:calc(-1 * var(--gut));padding-left:var(--gut);} }
+  /* Footer (2026-12-04): wordmark across the full width, then one row: studios left, Lore right. */
+  .sig-foot .wm{display:block;}
+  .sf-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:clamp(1.2rem,2.4vw,2rem);
+    padding-top:.9rem;border-top:1px dotted var(--line);}
+  .sf-lore{display:flex;align-items:baseline;gap:.6rem;text-decoration:none;font-family:var(--sans);color:var(--sw2);transition:color .2s;}
+  .sf-lore .sf-t{font-size:clamp(1.1rem,.9rem + .6vw,1.5rem);letter-spacing:-.015em;color:var(--ink);}
+  .sf-lore .sf-d{font-size:.78rem;color:var(--sw3);}
+  .sf-lore .ar{width:.75rem;height:.75rem;align-self:center;}
+  .sf-lore:hover .sf-d{color:var(--ink);}
+  #about{padding-bottom:clamp(52px,8vw,104px);}
+  .sig-foot{padding-bottom:0;}
   .focus-only{display:none;}
   body:has(.layout.focus) .focus-only{display:flex;}
 </style>
@@ -1503,13 +1507,12 @@ document.documentElement.className+=' js';
   <div class="app">
     <aside class="side">
       <h1 class="brand-h1"><a class="brand" href="https://lore.renaise.com" aria-label="Renaise · Lore, the work in order"><span class="sig-mk" aria-hidden="true"></span><span class="sr">Renaise · Portfolio</span></a></h1>
-      <a class="lore-top" href="https://lore.renaise.com">Lore<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
       <section class="statement">
         <p>Renaise is a creative director working from web to world<a class="fnref sm" id="fnref1" href="#fn1" aria-describedby="fn1"><sup>[&#8202;1&#8202;]</sup></a>: identity, product and data visualization for new technology to new productions.</p>
       </section>
       <!-- Views (2026-12-01): one primary switch in the rail. Selected = the three focus projects;
            All work = the grid, with search + the category filters as a second row under it.
-           Lore sits at the top of the rail, opposite the signature that also opens it (2026-12-03). -->
+           Lore lives in the footer, under the wordmark (2026-12-04). -->
       <nav class="views" aria-label="View">
         <button type="button" data-view="sel" aria-pressed="true">Selected<span class="n">3</span></button>
         <button type="button" data-view="all" aria-pressed="false">All work<span class="n" id="allN"></span></button>
@@ -1655,15 +1658,6 @@ document.documentElement.className+=' js';
 
     <section class="card" id="about">
       <div class="about">
-        <div class="wm">
-          <p class="wmname"><span class="wmword">Renaise</span><a class="fnref" id="fnref2" href="#fn2" aria-describedby="fn2"><sup>[&#8202;2&#8202;]</sup></a></p>
-          <ul class="ents" aria-label="Where she works">
-            <li><a href="https://codexfoundry.com" target="_blank" rel="noopener"><span class="ent" style="--m:url(/assets/ent-codex.png);--r:1"></span><span class="sr">Codex Foundry</span></a></li>
-            <li><a href="https://artificenyc.org" target="_blank" rel="noopener"><span class="ent" style="--m:url(/assets/ent-artifice.png);--r:1.891"></span><span class="sr">Artifice NYC</span></a></li>
-            <li><a href="https://studioartifice.com" target="_blank" rel="noopener"><span class="ent" style="--m:url(/assets/ent-studio.png);--r:2.031"></span><span class="sr">Studio Artifice</span></a></li>
-          </ul>
-        </div>
-        <div class="spacer"></div>
         <div class="cv">
           <div class="sec">
             <div class="lbl">Information</div>
@@ -1703,6 +1697,21 @@ document.documentElement.className+=' js';
             </div>
           </div>
         </div>
+      </div>
+    </section>
+    <!-- Footer (2026-12-04): the wordmark closes the page, the three studios + Lore under it,
+         then the footnotes. Lore lives here: the place a reader looks for everything else. -->
+    <section class="card sig-foot" aria-label="Renaise">
+      <div class="wm">
+        <p class="wmname"><span class="wmword">Renaise</span><a class="fnref" id="fnref2" href="#fn2" aria-describedby="fn2"><sup>[&#8202;2&#8202;]</sup></a></p>
+      </div>
+      <div class="sf-row">
+        <ul class="ents" aria-label="Where she works">
+              <li><a href="https://codexfoundry.com" target="_blank" rel="noopener"><span class="ent" style="--m:url(/assets/ent-codex.png);--r:1"></span><span class="sr">Codex Foundry</span></a></li>
+              <li><a href="https://artificenyc.org" target="_blank" rel="noopener"><span class="ent" style="--m:url(/assets/ent-artifice.png);--r:1.891"></span><span class="sr">Artifice NYC</span></a></li>
+              <li><a href="https://studioartifice.com" target="_blank" rel="noopener"><span class="ent" style="--m:url(/assets/ent-studio.png);--r:2.031"></span><span class="sr">Studio Artifice</span></a></li>
+            </ul>
+        <a class="sf-lore" href="https://lore.renaise.com"><span class="sf-t">Lore</span><span class="sf-d">The work in order</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
       </div>
     </section>
       <footer class="notes">
@@ -3483,11 +3492,7 @@ window.__up2x=function(u){ var b=String(u).split('?')[0]; return (window.__UP2X&
   var feed=document.querySelector('.feed'),slot=document.getElementById('mobile-signals'),side=document.querySelector('.side'),acts=document.querySelector('.acts');
   if(!feed||!slot||!side||!acts)return;
   var mq=matchMedia('(max-width:900px)');
-  // Lore: top right of the rail on desktop; on a phone the rail is a header and that corner
-  // belongs to the statement, so it joins the phone links row (.socials) instead (2026-12-03).
-  var lore=document.querySelector('.lore-top'),stmt=document.querySelector('.statement');
-  function place(){if(mq.matches){slot.appendChild(feed);var dock=document.querySelector('.socials');if(lore&&dock)dock.appendChild(lore);}
-    else{side.insertBefore(feed,acts);if(lore&&stmt)side.insertBefore(lore,stmt);}}
+  function place(){if(mq.matches)slot.appendChild(feed);else side.insertBefore(feed,acts);}
   place();mq.addEventListener('change',place);
 })();
 </script>
