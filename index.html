@@ -1454,8 +1454,8 @@
      outshouts the work. */
   .feed{gap:0;}
   /* The globe is as tall as it is wide, so it sits under the switch with no empty band above;
-     the rail's spare height goes to the gap before the links. */
-  @media(min-width:901px){ .side>.feed{flex:0 0 auto;min-height:0;} .feed .sig{flex:0 0 auto;aspect-ratio:1/1;min-height:0;max-height:none;} }
+     the rail's spare height splits evenly above and below it (2026-12-04). */
+  @media(min-width:901px){ .side>.feed{flex:0 0 auto;min-height:0;margin-block:auto;} .side>.acts{margin-top:0;} .feed .sig{flex:0 0 auto;aspect-ratio:1/1;min-height:0;max-height:none;} }
   /* Categories start on the rail's left edge like the switch above them. */
   .filters{display:flex;flex-wrap:wrap;gap:.26rem;}
   @media(min-width:901px){
