@@ -34,3 +34,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-11-25: Added the deck’s silent looping Maestro staff demo to the public case study using footage of the public prototype.
 
 - 2026-12-01: Homepage focus for OpenAI CD (Data + Interactive Visualization, NYC): three websites lead (Idler, Osmosis, Aputure) with labeled plain lines; other 18 behind "See all work" (#all); search/filters hidden until then. Statement = original form, "creative director". Globe + logotype open lore.renaise.com. Live 187f788.
+- 2026-12-04: rail revamp (Lore top right of the rail, phone links row; globe square; links at statement scale); deck email field one control; featured titles + case study subtitle in the sans; rail sticky restored after a position:relative regression (63d1e24).
