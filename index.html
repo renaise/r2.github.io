@@ -719,7 +719,7 @@
      height, sitting on its baseline, ink colored so they read as words. */
   /* Text stays in the prose gray; the companies are the only full-strength ink in the
      paragraph, with a word-space of room either side. */
-  .cv .body a.il{white-space:nowrap;color:var(--accent);margin:0 .22em;}
+  .cv .body a.il{white-space:nowrap;color:var(--accent);margin:0 0 0 .22em;}   /* no right margin: a comma follows each one */
   .cv .body a.il:hover{opacity:.7;}
   .cv .row .nm > a.il:first-child{margin-left:0;margin-right:.45em;}
   .cv .row .nm{display:flex;align-items:center;}
@@ -1413,7 +1413,7 @@
      (display leading .9-.95, statements 1.15-1.2); the sans steps back to a light weight and only
      labels the chrome. Last in the sheet so it settles the earlier per-breakpoint sizes. */
   .cs-mast h2{font-family:var(--sans);font-weight:400;font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.05;letter-spacing:-.015em;}   /* the name stays in the sans, a step under the serif subtitle's weight of presence */
-  .cs-mast .claim{font-family:var(--serif);font-size:clamp(1.25rem,1.6vw,1.55rem);line-height:1.15;letter-spacing:-.01em;margin-top:1rem;text-wrap:balance;}
+  .cs-mast .claim{font-family:var(--sans);font-weight:400;font-size:clamp(1.25rem,1.6vw,1.55rem);line-height:1.15;letter-spacing:-.015em;margin-top:1rem;text-wrap:balance;}
   /* The opening line is one more divided section, not a set-apart plate: section size + leading,
      the same 1.1rem off the rule above as every section below it (2026-11-24). */
   .cs-intro{font-size:clamp(1rem,.85rem + .25vw,1.12rem);line-height:1.38;letter-spacing:0;margin:-.7rem 0 0;padding:0 0 1.3rem;}
@@ -1455,7 +1455,7 @@
   .feed{gap:0;}
   /* Lore (2026-12-03): top right of the rail, on the signature's line; the signature opens
      Lore too, so this names where it goes. */
-  .side{position:relative;}
+  /* .side is sticky (a positioned box), so it already anchors .lore-top; never set it relative. */
   .lore-top{position:absolute;top:var(--gut);right:var(--gut);height:56px;display:flex;align-items:center;gap:.35rem;
     font-family:var(--sans);font-size:.78rem;color:var(--sw3);text-decoration:none;transition:color .2s;}
   .lore-top:hover{color:var(--ink);}
@@ -1471,6 +1471,8 @@
     .acts .foot{margin-top:.9rem;}
   }
   @media(max-width:900px){ .mobile-signals:has(.feed){border-bottom:0;margin-bottom:0;} .socials .lore-top{position:static;} }
+  /* The footnotes' rule starts at the rail like every section rule above it (2026-12-04). */
+  @media(min-width:901px){ .notes{margin-left:calc(-1 * var(--gut));padding-left:var(--gut);} }
   .focus-only{display:none;}
   body:has(.layout.focus) .focus-only{display:flex;}
 </style>
