@@ -476,12 +476,10 @@
   /* about / CV */
   /* ── scaffold, after brand.artificenyc.org: sticky rail + measured main column ── */
   .app{display:flex;align-items:flex-start;}
-  /* The rail widens on hover (2026-11-19): a negative right margin of the same amount keeps
-     its footprint at --rail, so it slides over the grid instead of pushing it, and the
-     globe grows with it (ResizeObserver). Desktop only; a short delay ignores fly-overs. */
+  /* The rail no longer widens on hover (removed 2026-12-06, Renaise: "why is the panel
+     expanding?"). Keep its width fixed at --rail. */
   @media(min-width:901px){
     .side{transition:width .45s cubic-bezier(.2,.7,.2,1) .12s,margin-right .45s cubic-bezier(.2,.7,.2,1) .12s,box-shadow .45s;z-index:6;background:var(--bg1);}
-    .side:hover{width:calc(var(--rail) + 140px);margin-right:-140px;box-shadow:24px 0 48px rgba(0,0,0,.35);}
     .cs-open .side:hover{width:var(--rail);margin-right:0;box-shadow:none;}
   }
   .side{position:sticky;top:0;height:100vh;width:var(--rail);flex-shrink:0;
@@ -1477,7 +1475,6 @@
   .sig-foot{padding-top:clamp(36px,5vw,72px);padding-bottom:0;}
   /* 2026-12-06. The globe's home is the footer, beside Lore: it is Lore's picture and clicks
      through to it. The rail keeps words and links only. */
-  @media(min-width:901px){ .side>.acts{margin-top:auto;} }
   /* Footer base (2026-12-06): one dotted rule under the wordmark, then one row on the CV's
      grid. Studio marks in the label column, the footnotes in the content column, and Lore
      with its globe at the right edge. */
@@ -1613,6 +1610,11 @@ document.documentElement.className+=' js';
       <!-- Signals: the data visualization only. Moshpit and Fielder each play a recording of
            their map; anything else in this frame (Are.na saves, the Figma file) said nothing
            about the work, so it was taken out 2026-11-11. -->
+      <section class="feed" aria-label="Signals" hidden>
+        <!-- One recording, no tabs (2026-11-19): the Artifacts/Field tabs are gone; "Artifacts"
+             collided with the Artifacts link above, and Moshpit is the one map kept. -->
+        <a class="sig" target="_blank" rel="noopener"></a>
+      </section>
       <div class="acts">
         <a href="mailto:krenaise@gmail.com"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5" width="19" height="14"/><path d="M2.5 5.5 12 13l9.5-7.5"/></svg></span><span class="tx">Email</span> <span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
         <a href="https://www.linkedin.com/in/renaise-kim-408641123" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span><span class="tx">LinkedIn</span> <span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
@@ -1782,11 +1784,6 @@ document.documentElement.className+=' js';
       <footer class="notes">
         <div class="sf-lw">
           <a class="sf-lore" href="https://lore.renaise.com"><span class="sf-t">Lore</span><span class="sf-d">The work in order</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="butt" stroke-linejoin="miter"><path d="M1.6 14.4 14.4 1.6" /><path d="M5.4 1.6H14.4V10.6" /></svg></span></a>
-            <section class="feed" aria-label="Signals" hidden>
-        <!-- One recording, no tabs (2026-11-19): the Artifacts/Field tabs are gone; "Artifacts"
-             collided with the Artifacts link above, and Moshpit is the one map kept. -->
-        <a class="sig" target="_blank" rel="noopener"></a>
-      </section>
         </div>
 
         <div class="nts">
@@ -3573,7 +3570,8 @@ window.__up2x=function(u){ var b=String(u).split('?')[0]; return (window.__UP2X&
   var feed=document.querySelector('.feed'),slot=document.getElementById('mobile-signals'),side=document.querySelector('.side'),acts=document.querySelector('.acts');
   if(!feed||!slot||!side||!acts)return;
   var mq=matchMedia('(max-width:900px)');
-  /* The globe lives in the footer at every width (2026-12-06); nothing to move. */
+  function place(){if(mq.matches)slot.appendChild(feed);else side.insertBefore(feed,acts);}
+  place();mq.addEventListener('change',place);
 })();
 </script>
 <script>

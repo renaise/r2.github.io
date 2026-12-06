@@ -40,3 +40,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-06: Reformat. Rail links = CV ledger rows (name left, arrow right, dotted rule, .9rem). Footer row on the CV grid: Lore label pill + globe | footnotes | studio marks right.
 - 2026-12-06: Design-mode pass. Rail links one row at the foot (no rules/arrows), rail frosted + edge fades; Information without row/section rules; artifact tiles unframed.
 - 2026-12-06: One grid. From 1100px Information/Milestones/Studios + Roles and the footer row sit on the 4 page columns (label col + 3 Artifacts tracks); 1500+ all three side by side.
+- 2026-12-06: Globe back in the left rail (centered between switch and links; phone = under the statement). Rail hover widening removed.
