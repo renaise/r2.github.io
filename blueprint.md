@@ -41,3 +41,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-06: Design-mode pass. Rail links one row at the foot (no rules/arrows), rail frosted + edge fades; Information without row/section rules; artifact tiles unframed.
 - 2026-12-06: One grid. From 1100px Information/Milestones/Studios + Roles and the footer row sit on the 4 page columns (label col + 3 Artifacts tracks); 1500+ all three side by side.
 - 2026-12-06: Globe back in the left rail (centered between switch and links; phone = under the statement). Rail hover widening removed.
+- 2026-12-06: Selected / All work switch removed; the grid is home again. Tabs: Identity, Interfaces, Sites, Systems (Systems = projects with a documented design system in cs-data). SOOT 'Context / Genesis' block rewritten as 'The name'.
