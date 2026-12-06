@@ -39,3 +39,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-06: Signature retraced (dry-ink tail bridged into one stroke); hover logotype removed; footer = wordmark, one rule, one row on the CV grid (marks · footnotes · Lore + globe); one rule weight site-wide (--line-soft = --line).
 - 2026-12-06: Reformat. Rail links = CV ledger rows (name left, arrow right, dotted rule, .9rem). Footer row on the CV grid: Lore label pill + globe | footnotes | studio marks right.
 - 2026-12-06: Design-mode pass. Rail links one row at the foot (no rules/arrows), rail frosted + edge fades; Information without row/section rules; artifact tiles unframed.
+- 2026-12-06: One grid. From 1100px Information/Milestones/Studios + Roles and the footer row sit on the 4 page columns (label col + 3 Artifacts tracks); 1500+ all three side by side.
