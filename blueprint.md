@@ -38,3 +38,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-06: Idler cover rebuilt crisp from the native 2560 render (no frame blending, chart 1.11x); hover = light Shell on the chart's ground. Globe moved to the footer under Lore; rail clamped, widening reveals the Renaise logotype.
 - 2026-12-06: Signature retraced (dry-ink tail bridged into one stroke); hover logotype removed; footer = wordmark, one rule, one row on the CV grid (marks · footnotes · Lore + globe); one rule weight site-wide (--line-soft = --line).
 - 2026-12-06: Reformat. Rail links = CV ledger rows (name left, arrow right, dotted rule, .9rem). Footer row on the CV grid: Lore label pill + globe | footnotes | studio marks right.
+- 2026-12-06: Design-mode pass. Rail links one row at the foot (no rules/arrows), rail frosted + edge fades; Information without row/section rules; artifact tiles unframed.

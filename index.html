@@ -1514,16 +1514,24 @@
   .sf-lore:hover .sf-d{color:inherit;opacity:1;}
   .notes .ents{justify-self:end;}
   @media(max-width:900px){ .notes .ents{justify-self:start;order:-1;} .sf-lw{max-width:none;} .sf-lw .sf-lore{align-self:flex-start;} .sf-lw .sf-lore .ar{margin-left:0;} }
-  /* Rail links as ledger rows, the same row the CV uses: name left, arrow right, one dotted
-     rule under each, one size with the switch and the clock row around them. */
+  /* 2026-12-06 (design mode). The rail's links sit in one row at the foot, no rules, no
+     arrows; the rail is a frosted ground that fades out at its top and bottom edges. */
   @media(min-width:901px){
-    .acts{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:0;border-top:1px dotted var(--line);}
-    .acts>a,.acts>.foot{width:100%;align-self:stretch;}
-    .acts>.foot{padding:.9rem 0 0;margin-right:0;}
-    .acts a{font-size:.9rem;line-height:1.3;letter-spacing:0;padding:.55rem 0;margin:0;border:0;border-bottom:1px dotted var(--line);border-radius:0;}
-    .acts a:hover{border-color:var(--line);}
-    .acts .foot{margin-top:1rem;}
+    .acts{display:flex;flex-flow:row wrap;align-items:baseline;gap:.35rem 1rem;padding-top:0;border-top:0;}
+    .acts>a{width:auto;font-size:.8rem;line-height:1.3;letter-spacing:0;padding:.3rem 0;margin:0;border:0;border-radius:0;}
+    .acts>a .ar{display:none;}
+    .acts>.foot{flex:1 0 100%;width:100%;padding:.8rem 0 0;margin:.4rem 0 0;}
+    .side{background:color-mix(in srgb,var(--bg1) 78%,transparent);
+      -webkit-backdrop-filter:blur(20px) saturate(1.1);backdrop-filter:blur(20px) saturate(1.1);}
+    .side{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 calc(14px + var(--ft)),#000 calc(100% - 22px - var(--fb)),transparent 100%),linear-gradient(to left,#000 1px,transparent 1px);
+              mask-image:linear-gradient(to bottom,transparent 0,#000 calc(14px + var(--ft)),#000 calc(100% - 22px - var(--fb)),transparent 100%),linear-gradient(to left,#000 1px,transparent 1px);}
   }
+  /* Information: one rule for the section, nothing between its parts or its rows. */
+  #about{padding-top:clamp(28px,4vw,56px);}
+  #artifacts{padding-bottom:clamp(36px,5vw,64px);}
+  #about .cv .sec{border-top:0;}
+  #about .cv .row{border-bottom:0;padding:.38rem 0;}
+  .art .sp{border:0;}
   .focus-only{display:none;}
   body:has(.layout.focus) .focus-only{display:flex;}
 </style>
