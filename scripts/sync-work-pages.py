@@ -39,6 +39,10 @@ def render(rec):
     # A project with no four-part text keeps whatever the page already had.
     return "\n\n".join(out) if out else None
 
+def flat(rec):
+    return "".join(f"<section><h2>{label}</h2><p>{esc(' '.join(p.strip() for p in rec[key].split(chr(10)) if p.strip()))}</p></section>\n"
+                   for key, label in SECTIONS if rec.get(key))
+
 def main():
     check = "--check" in sys.argv
     data, stale = payload(), []
@@ -51,7 +55,15 @@ def main():
         if block is None:
             print(f"  {slug}: no four-part text, left alone"); continue
         src = page.read_text()
-        new = re.sub(r'    <section>.*</section>', block, src, count=1, flags=re.S)
+        if re.search(r'^    <section>$', src, re.M):
+            new = re.sub(r'    <section>.*</section>', block, src, count=1, flags=re.S)
+        else:
+            # The one-line form (19 of 20 pages, 2026-12-06): `<section><h2>Label</h2><p>…</p></section>`
+            # per part, with the hook as the paragraph after </dl>. The indented pattern above
+            # never matched these, so they printed "already in sync" while drifting.
+            new = re.sub(r'(?:<section><h2>[^\n]*</section>\n)+', flat(rec), src, count=1)
+            if rec.get("hook"):
+                new = re.sub(r'(</dl>\n)<p>[^\n]*</p>\n', lambda m: m.group(1) + f"<p>{esc(rec['hook'])}</p>\n", new, count=1)
         if new == src:
             print(f"  {slug}: already in sync")
         elif check:
