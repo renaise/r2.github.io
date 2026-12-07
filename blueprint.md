@@ -46,3 +46,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-06 Rail 360px from 1240px, icons at text height (.9em) desktop + phone, phone links carry icons; footer notes .78rem, Lore + marks share a row on phones.
 - 2026-12-06 Equal-ink icons (LinkedIn as 'in', Are.na/Email + studio marks scaled by 1/sqrt(coverage), measured); wordmark fit script fixed (NaN gap) so it spans the row again.
 - 2026-12-06 Card previews framed: captures inset 5.5% whole (contain) over the frost, no hover zoom; .bleed keeps full bleed for Original Sin, Artifice Brand, rememe.
+- 2026-12-06 Window inset 10% (80%); Maestro first in authored order (CMS store has 11/20 slugs, inert); Lighthouse cover reversed (footer first, v=3); Artifact Index cover re-captured from live (v=2).
