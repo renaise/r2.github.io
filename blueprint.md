@@ -48,3 +48,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-06 Card previews framed: captures inset 5.5% whole (contain) over the frost, no hover zoom; .bleed keeps full bleed for Original Sin, Artifice Brand, rememe.
 - 2026-12-06 Window inset 10% (80%); Maestro first in authored order (CMS store has 11/20 slugs, inert); Lighthouse cover reversed (footer first, v=3); Artifact Index cover re-captured from live (v=2).
 - 2026-12-06 Copy sweep for a 5-minute read: 25 lines made literal (no inference), Vamos case tightened; sync-work-pages.py now handles the one-line page form (19/20 pages were silently skipped).
+- 2026-12-07 · Copy pass 3 (cards, rail, case studies plainer); Maestro references fixed (screenshots were 648px tall: img height attr beat aspect-ratio) and reformatted Pattern / In Maestro; every reference mark [1][2] now in the sans.
