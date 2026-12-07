@@ -52,3 +52,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-07 · Project view: rail compacts to 264px (--rail under .cs-open), filters wrap. Horizontal rules lighter (--hr .26/.30) with 1px dot / 3px gap via border-image. Mercury, Ramp, Sanity reference GIFs + posters cropped to content, shown 4:3 cover (full bleed).
 - 2026-12-07 · Compact rail: icons only (22px), no filter tabs. Maestro refs: Sanity removed; all 4 files on one 1054:618 frame, whole dashboard kept. Captions .8rem at --sw3, full opacity. Caption copy pass (Depictions, Biota, Maestro, FLORA). Rules denser (2px gap) and a touch stronger (.34/.38).
 - 2026-12-07 · Compact rail: icons sit just above the clock row (acts row-gap 0, foot padding .35rem).
+- 2026-12-07 · Phone (<=600px): mark stacks over a full-width statement, tighter gap above the grid, card window 88%, AFXBOT 'In Development' spacing fixed (tnum widened the space).

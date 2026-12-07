@@ -1653,6 +1653,17 @@
   .cs .cs-lbl{opacity:.9;}
   .cs-refs--maestro .cs-ref-head small{font-size:.72rem;}
   .cs-ref span,.cs-sec .cs-ref p,.cs-refs--maestro .cs-ref-bullets{font-size:.8rem;color:var(--sw3);}
+  /* Phone (2026-12-07, Renaise: "format the phone better"). The mark stacks over the
+     statement so the bio runs full width; sections tighten; the screenshot window grows
+     to 88%, its tag following the inset, and the gap above the first card closes. */
+  @media(max-width:600px){
+    .brand-h1,.statement{flex:1 0 100%;}
+    .side{row-gap:1rem;}
+    .card{padding-top:2.4rem;padding-bottom:2.4rem;}
+    .proj:not(.bleed) .media .cover,.proj:not(.bleed) .media .sys{top:6%;left:6%;width:88%;height:88%;}
+    .proj:not(.bleed) .media .tag{left:calc(6% + .45rem);bottom:calc(6% + .45rem);}
+    .side{padding-bottom:.9rem;} .wrap{padding-top:0;}
+  }
   .focus-only{display:none;}
   body:has(.layout.focus) .focus-only{display:flex;}
 </style>
@@ -1809,7 +1820,7 @@ document.documentElement.className+=' js';
       </a>
       <div class="proj wip" data-cat="identity">
         <div class="media" aria-hidden="true" style="--poster:url(/stage/studio-artifice/art/figure.jpg)"><video class="cover whole" data-free src="/stage/studio-artifice/art/figure.mp4" muted loop playsinline preload="none" poster="/stage/studio-artifice/art/figure.jpg" aria-label="The Studio Artifice figure under a heat camera"></video><img class="sys whole" src="/stage/studio-artifice/art/figure.jpg" alt="" loading="lazy"><span class="tag">In Development</span></div>
-        <div class="cols"><div class="c0"><span class="nmw"><b>AFXBOT</b></span><span class="yr">In Development</span></div><div class="c1"><span class="t">An Agentic Brand System for Artifice NYC</span><br><span class="m">In progress</span></div></div>
+        <div class="cols"><div class="c0"><span class="nmw"><b>AFXBOT</b></span><span class="yr" style="font-variant-numeric:normal">In Development</span></div><div class="c1"><span class="t">An Agentic Brand System for Artifice NYC</span><br><span class="m">In progress</span></div></div>
       </div>
       </div>
       <p class="none" id="none" hidden>Nothing matches that.</p>
