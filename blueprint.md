@@ -56,3 +56,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-08 · Project subtitle sweep: 18 card/case titles rewritten (specific, no repeats of the name or a neighbor's verb); routes, /work and llms.txt regenerated.
 - 2026-12-08 · rememe: new 2144px cover, research + vision slides, Context copy, year 2022–23; FLORA card moved ahead of SOOT.
 - 2026-12-08 · Depictions flyer shown at its own portrait ratio (poster flag, 34rem), no longer letterboxed in 16:9.
+- 2026-12-08 · About + rail statement refined; Biota 2025–26, Designer + Developer, impact restated from cf-biota CONTEXT; playbook row now SAFX Prompting Playbook (no Artifice mark on commercial tooling).

@@ -13,7 +13,7 @@
 - [Maestro](https://renaise.com/work/maestro/): Membership + Programming Software for Institutions. Role: Design Lead.
 - [Aputure](https://renaise.com/work/aputure/): A Global Website for Film Lighting. Role: Art Director + Designer.
 - [The Depictions of Original Sin](https://renaise.com/work/depictions-of-original-sin/): A 30-Minute AI Film in 6 Parts. Role: Creative Director.
-- [Biota](https://renaise.com/work/biota/): An AI Image + Video App Built on Templates. Role: Designer.
+- [Biota](https://renaise.com/work/biota/): An AI Image + Video App Built on Templates. Role: Designer + Developer.
 - [Studio Artifice](https://renaise.com/work/studio-artifice/): An Identity + Website for My Design Studio. Role: Founder + Creative Director.
 - [Lighthouse](https://renaise.com/work/lighthouse/): An Identity + Website for U.S. Work Visas. Role: Lead Designer.
 - [The Artifact Index](https://renaise.com/work/the-artifact-index/): A Public Archive of Creative Process. Role: Creative Director.
