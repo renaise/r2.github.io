@@ -61,3 +61,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-08: PRIV deck + brand.studioartifice.com applied: Maestro research/shapes/color refs + review finding; SOOT explorations/handoff + problem; FLORA node library; Fielder focus/select/views + 4 views + demo size; Moshpit cluster; Studio Artifice guidelines cover, figure pair, phase colors from the brand site.
 - 2026-12-08: Idler card moved ahead of Maestro.
 - 2026-12-08: SF Compute identity added (from Figma SAFX ID SFC), before Maestro; SOOT after Aputure; CineBox after Lighthouse; Codex Foundry dated 2024.
+- 2026-12-08: SF Compute moved off renaise.com to Lore only (Renaise).
