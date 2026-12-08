@@ -57,3 +57,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-08 · rememe: new 2144px cover, research + vision slides, Context copy, year 2022–23; FLORA card moved ahead of SOOT.
 - 2026-12-08 · Depictions flyer shown at its own portrait ratio (poster flag, 34rem), no longer letterboxed in 16:9.
 - 2026-12-08 · About + rail statement refined; Biota 2025–26, Designer + Developer, impact restated from cf-biota CONTEXT; playbook row now SAFX Prompting Playbook (no Artifice mark on commercial tooling).
+- 2026-12-08 · Format pass: every case-study media ratio checked against its file; Depictions moodboard (3:1), show-159 (3:2) and the two portrait show photos (halves) no longer letterboxed. Stage media now honor half. All 19 case studies clean at 390 + 1440 (no overflow, broken or upscaled images).
