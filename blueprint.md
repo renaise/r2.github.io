@@ -55,3 +55,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-07 · Phone (<=600px): mark stacks over a full-width statement, tighter gap above the grid, card window 88%, AFXBOT 'In Development' spacing fixed (tnum widened the space).
 - 2026-12-08 · Project subtitle sweep: 18 card/case titles rewritten (specific, no repeats of the name or a neighbor's verb); routes, /work and llms.txt regenerated.
 - 2026-12-08 · rememe: new 2144px cover, research + vision slides, Context copy, year 2022–23; FLORA card moved ahead of SOOT.
+- 2026-12-08 · Depictions flyer shown at its own portrait ratio (poster flag, 34rem), no longer letterboxed in 16:9.
