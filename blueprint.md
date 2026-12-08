@@ -53,3 +53,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-07 · Compact rail: icons only (22px), no filter tabs. Maestro refs: Sanity removed; all 4 files on one 1054:618 frame, whole dashboard kept. Captions .8rem at --sw3, full opacity. Caption copy pass (Depictions, Biota, Maestro, FLORA). Rules denser (2px gap) and a touch stronger (.34/.38).
 - 2026-12-07 · Compact rail: icons sit just above the clock row (acts row-gap 0, foot padding .35rem).
 - 2026-12-07 · Phone (<=600px): mark stacks over a full-width statement, tighter gap above the grid, card window 88%, AFXBOT 'In Development' spacing fixed (tnum widened the space).
+- 2026-12-08 · Project subtitle sweep: 18 card/case titles rewritten (specific, no repeats of the name or a neighbor's verb); routes, /work and llms.txt regenerated.
