@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-25
+updated: 2026-12-14
 ---
 # renaise.com
 
@@ -13,6 +13,8 @@ index.html owns cards + case-study data. DESIGN.md defines visual rules. scripts
 GitHub Pages publishes main from renaise/r2.github.io to renaise.com. CNAME must remain.
 
 ## State
+The homepage chronology link reads “Work in order” and points to lore.renaise.com.
+
 Maestro case study uses the deck’s uncropped 16:9 staff demo as its first walkthrough; the deck-sharing flow is unchanged.
 
 Principal-brand portfolio pass published + verified on renaise.com: Idler, Osmosis, SOOT lead; preserved archive + design identity.
@@ -62,3 +64,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-08: Idler card moved ahead of Maestro.
 - 2026-12-08: SF Compute identity added (from Figma SAFX ID SFC), before Maestro; SOOT after Aputure; CineBox after Lighthouse; Codex Foundry dated 2024.
 - 2026-12-08: SF Compute moved off renaise.com to Lore only (Renaise).
+- 2026-12-14: Renamed the homepage Lore link to Work in order and removed its duplicate subtitle; destination unchanged.
