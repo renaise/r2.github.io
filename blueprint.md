@@ -13,6 +13,8 @@ index.html owns cards + case-study data. DESIGN.md defines visual rules. scripts
 GitHub Pages publishes main from renaise/r2.github.io to renaise.com. CNAME must remain.
 
 ## State
+Six Artists, One Brief is the case-study title; The Depictions of Original Sin is the film title; Google Labs / Flow remains credited.
+
 All homepage cover labels share the Artifice card’s bottom-left inset.
 
 The in-development card uses one status badge at the bottom left of its cover.
@@ -72,3 +74,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-14: Kept the bottom-left In development cover badge and removed duplicate card status text.
 - 2026-12-14: Unified cover-label placement at the bottom left on desktop and mobile.
 - 2026-12-14: Renamed the homepage chronology link to Timeline of Work; destination unchanged.
+- 2026-12-14: Updated the film case-study title and preserved the film name and Google Labs / Flow credit.
