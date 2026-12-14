@@ -17,7 +17,7 @@ All homepage cover labels share the Artifice card’s bottom-left inset.
 
 The in-development card uses one status badge at the bottom left of its cover.
 
-The homepage chronology link reads “Work in order” and points to lore.renaise.com.
+The homepage chronology link reads “Timeline of Work” and points to lore.renaise.com.
 
 Maestro case study uses the deck’s uncropped 16:9 staff demo as its first walkthrough; the deck-sharing flow is unchanged.
 
@@ -71,3 +71,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-14: Renamed the homepage Lore link to Work in order and removed its duplicate subtitle; destination unchanged.
 - 2026-12-14: Kept the bottom-left In development cover badge and removed duplicate card status text.
 - 2026-12-14: Unified cover-label placement at the bottom left on desktop and mobile.
+- 2026-12-14: Renamed the homepage chronology link to Timeline of Work; destination unchanged.
