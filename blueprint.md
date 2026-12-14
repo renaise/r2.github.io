@@ -13,6 +13,8 @@ index.html owns cards + case-study data. DESIGN.md defines visual rules. scripts
 GitHub Pages publishes main from renaise/r2.github.io to renaise.com. CNAME must remain.
 
 ## State
+The Bungies homepage card links to the standalone browser-local prototype.
+
 The Bungies card uses the supplied rabbit artwork as its cover.
 
 Bungies replaces AFXBOT on the homepage, with one bottom-left In development badge.
@@ -81,3 +83,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-14: Updated the film case-study title and preserved the film name and Google Labs / Flow credit.
 - 2026-12-14: Renamed AFXBOT to Bungies and updated its description to reflect the standalone knowledge-base tool.
 - 2026-12-14: Replaced the Bungies cover with the supplied rabbit artwork; retained one bottom-left In development badge.
+- 2026-12-14: Linked the Bungies card to the standalone prototype; retained its single status badge.
