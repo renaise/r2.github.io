@@ -13,6 +13,8 @@ index.html owns cards + case-study data. DESIGN.md defines visual rules. scripts
 GitHub Pages publishes main from renaise/r2.github.io to renaise.com. CNAME must remain.
 
 ## State
+All homepage cover labels share the Artifice card’s bottom-left inset.
+
 The in-development card uses one status badge at the bottom left of its cover.
 
 The homepage chronology link reads “Work in order” and points to lore.renaise.com.
@@ -68,3 +70,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-08: SF Compute moved off renaise.com to Lore only (Renaise).
 - 2026-12-14: Renamed the homepage Lore link to Work in order and removed its duplicate subtitle; destination unchanged.
 - 2026-12-14: Kept the bottom-left In development cover badge and removed duplicate card status text.
+- 2026-12-14: Unified cover-label placement at the bottom left on desktop and mobile.
