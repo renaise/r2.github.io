@@ -25,4 +25,4 @@
 - [Moshpit](https://renaise.com/work/moshpit/): Shareable Collections from Saved Instagram Posts. Role: Designer + Developer.
 - [Codex Foundry](https://renaise.com/work/codex-foundry/): A Website for My Software Company. Role: Founder.
 - [Mythra](https://renaise.com/work/mythra/): A Protocol for Opening Live Websites in Chat. Role: Co-author.
-- [rememe](https://renaise.com/work/rememe/): An iPhone App Where Any Post Can Be Remixed. Role: Product Designer.
+- [rememe](https://renaise.com/work/rememe/): Recomposible Meme Templates. Role: Product Designer.

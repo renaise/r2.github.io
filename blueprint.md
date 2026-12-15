@@ -13,6 +13,8 @@ index.html owns cards + case-study data. DESIGN.md defines visual rules. scripts
 GitHub Pages publishes main from renaise/r2.github.io to renaise.com. CNAME must remain.
 
 ## State
+Phone card covers and alternate previews show the whole frame; rememe is labeled Recomposible Meme Templates.
+
 Phone layout has a larger search field, balanced filter rows, and tighter card spacing.
 
 The Bungies homepage card links to the standalone browser-local prototype.
@@ -94,3 +96,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-15: SOOT titled "Vector Search with Visual Collections"; Osmosis titled "Identity + Site for Forward Deployed RL".
 - 2026-12-15: Lighthouse cover slowed 3x, Codex Foundry cover 2x (re-encoded with blended frames) so card covers move at a similar pace.
 - 2026-12-15: Refined the phone search, filters and portfolio card spacing without changing desktop or cover labels.
+- 2026-12-15: Removed mobile cover cropping and updated the rememe title.
