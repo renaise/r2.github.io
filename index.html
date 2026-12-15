@@ -1667,6 +1667,20 @@
   .cs-shot.tall.poster > img{width:min(100%,34rem);margin-inline:auto;}
   .focus-only{display:none;}
   body:has(.layout.focus) .focus-only{display:flex;}
+
+  /* Phone toolbar and portfolio rhythm. Keep desktop and the cover badge rules intact. */
+  @media(max-width:600px){
+    .side .find input{font-size:16px;min-height:44px;}
+    .side .filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.2rem;margin-top:0;}
+    .side .filters button{min-width:0;min-height:44px;padding-inline:.15rem;white-space:nowrap;}
+    .side .filters .n{display:none;}
+    .layout{grid-template-columns:minmax(0,1fr);row-gap:2.25rem;}
+    .proj .cols{min-width:0;row-gap:.45rem;}
+    .proj .c0,.proj .c1{min-width:0;overflow-wrap:anywhere;}
+  }
+  @media(max-width:360px){
+    .side .filters{grid-template-columns:repeat(3,minmax(0,1fr));}
+  }
 </style>
 <script>
 // Runs before first paint: resolves the theme so the page never flashes the wrong one.
