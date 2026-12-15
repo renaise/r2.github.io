@@ -97,3 +97,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-15: Lighthouse cover slowed 3x, Codex Foundry cover 2x (re-encoded with blended frames) so card covers move at a similar pace.
 - 2026-12-15: Refined the phone search, filters and portfolio card spacing without changing desktop or cover labels.
 - 2026-12-15: Removed mobile cover cropping and updated the rememe title.
+- 2026-12-15: Updated the Codex Foundry subtitle to Consumer App Studio.
