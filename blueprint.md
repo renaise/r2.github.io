@@ -89,3 +89,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-14: Biota navigation map image recaptured from the current p-biota map (full tree, new legend); caption updated.
 - 2026-12-15: the Depictions card and case study renamed "Google Labs" (was "Six Artists, One Brief").
 - 2026-12-15: Bungies card titled "Multiplayer Agentic Habitat".
+- 2026-12-15: SOOT titled "Vector Search with Visual Collections"; Osmosis titled "Identity + Site for Forward Deployed RL".

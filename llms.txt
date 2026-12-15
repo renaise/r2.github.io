@@ -7,8 +7,8 @@
 ## Public case studies
 
 - [Idler](https://renaise.com/work/idler/): An Identity + Launch Site for AI Agent Training. Role: Brand Designer.
-- [Osmosis](https://renaise.com/work/osmosis/): An Identity for Task-Specific AI Models. Role: Brand Designer.
-- [SOOT](https://renaise.com/work/soot/): An Image Library Searched by Look. Role: Lead Product Designer.
+- [Osmosis](https://renaise.com/work/osmosis/): Identity + Site for Forward Deployed RL. Role: Brand Designer.
+- [SOOT](https://renaise.com/work/soot/): Vector Search with Visual Collections. Role: Lead Product Designer.
 - [FLORA](https://renaise.com/work/flora/): A Node Canvas for AI Image + Video Models. Role: Founding Designer.
 - [Maestro](https://renaise.com/work/maestro/): Membership + Programming Software for Institutions. Role: Design Lead.
 - [Aputure](https://renaise.com/work/aputure/): A Global Website for Film Lighting. Role: Art Director + Designer.
