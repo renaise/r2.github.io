@@ -84,3 +84,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-14: Renamed AFXBOT to Bungies and updated its description to reflect the standalone knowledge-base tool.
 - 2026-12-14: Replaced the Bungies cover with the supplied rabbit artwork; retained one bottom-left In development badge.
 - 2026-12-14: Linked the Bungies card to the standalone prototype; retained its single status badge.
+- 2026-12-14: Studio Artifice retitled "Site + Identity for Studio Artifice"; "design studio" dropped from its copy.
