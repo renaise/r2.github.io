@@ -1684,6 +1684,8 @@
 
   #work .proj .media :is(.cover,.sys){object-fit:contain;object-position:center;padding:0;transform:none;animation:none;}
   #work .proj .media::before{background-size:contain;background-repeat:no-repeat;}
+  /* Preserve the full source in case-study frames, including poster and comparison media. */
+  .cs :is(img,video){object-fit:contain !important;}
 </style>
 <script>
 // Runs before first paint: resolves the theme so the page never flashes the wrong one.
