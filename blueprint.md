@@ -13,7 +13,7 @@ index.html owns cards + case-study data. DESIGN.md defines visual rules. scripts
 GitHub Pages publishes main from renaise/r2.github.io to renaise.com. CNAME must remain.
 
 ## State
-Phone card covers and alternate previews show the whole frame; rememe is labeled Recomposible Meme Templates.
+Card covers and alternate previews show the whole frame on phone and desktop; rememe is labeled Recomposible Meme Templates.
 
 Phone layout has a larger search field, balanced filter rows, and tighter card spacing.
 
@@ -98,3 +98,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-15: Refined the phone search, filters and portfolio card spacing without changing desktop or cover labels.
 - 2026-12-15: Removed mobile cover cropping and updated the rememe title.
 - 2026-12-15: Updated the Codex Foundry subtitle to Consumer App Studio.
+- 2026-12-15: Extended uncropped cover and hover framing to desktop.

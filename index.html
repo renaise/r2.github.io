@@ -1682,10 +1682,8 @@
     .side .filters{grid-template-columns:repeat(3,minmax(0,1fr));}
   }
 
-  @media(max-width:600px){
-    #work .proj .media :is(.cover,.sys){object-fit:contain;object-position:center;padding:0;transform:none;animation:none;}
-    #work .proj .media::before{background-size:contain;background-repeat:no-repeat;}
-  }
+  #work .proj .media :is(.cover,.sys){object-fit:contain;object-position:center;padding:0;transform:none;animation:none;}
+  #work .proj .media::before{background-size:contain;background-repeat:no-repeat;}
 </style>
 <script>
 // Runs before first paint: resolves the theme so the page never flashes the wrong one.
