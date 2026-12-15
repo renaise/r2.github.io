@@ -90,3 +90,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-15: the Depictions card and case study renamed "Google Labs" (was "Six Artists, One Brief").
 - 2026-12-15: Bungies card titled "Multiplayer Agentic Habitat".
 - 2026-12-15: SOOT titled "Vector Search with Visual Collections"; Osmosis titled "Identity + Site for Forward Deployed RL".
+- 2026-12-15: Lighthouse cover slowed 3x, Codex Foundry cover 2x (re-encoded with blended frames) so card covers move at a similar pace.
