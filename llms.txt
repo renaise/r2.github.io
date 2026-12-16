@@ -22,7 +22,7 @@
 - [CineBox](https://renaise.com/work/cinebox/): A Film Reference Search by Mood + Color. Role: Designer + Developer.
 - [Vamos](https://renaise.com/work/vamos/): A Trip Planner for Groups. Role: Design Director.
 - [Fielder](https://renaise.com/work/fielder/): An Image Map That Runs in the Browser. Role: Designer + Developer.
-- [Moshpit](https://renaise.com/work/moshpit/): Shareable Collections from Saved Instagram Posts. Role: Designer + Developer.
+- [Moshpit](https://renaise.com/work/moshpit/): Shareable Collections from Saved Posts. Role: Designer + Developer.
 - [Codex Foundry](https://renaise.com/work/codex-foundry/): Consumer App Studio. Role: Founder.
 - [Mythra](https://renaise.com/work/mythra/): A Protocol for Opening Live Websites in Chat. Role: Co-author.
-- [rememe](https://renaise.com/work/rememe/): Recomposible Meme Templates. Role: Product Designer.
+- [rememe](https://renaise.com/work/rememe/): Recomposable Meme Templates. Role: Product Designer.

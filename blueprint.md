@@ -15,7 +15,7 @@ GitHub Pages publishes main from renaise/r2.github.io to renaise.com. CNAME must
 ## State
 Case-study images and videos fit their full source frame on desktop and mobile.
 
-Card covers and alternate previews show the whole frame on phone and desktop; rememe is labeled Recomposible Meme Templates.
+Card covers and alternate previews show the whole frame on phone and desktop; rememe is labeled Recomposable Meme Templates.
 
 Phone layout has a larger search field, balanced filter rows, and tighter card spacing.
 
@@ -102,3 +102,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-15: Updated the Codex Foundry subtitle to Consumer App Studio.
 - 2026-12-15: Extended uncropped cover and hover framing to desktop.
 - 2026-12-15: Prevented crop on case-study imagery, videos and reference previews at all widths.
+- 2026-12-16: Title polish: rememe spelling fixed to "Recomposable Meme Templates"; Moshpit retitled "Shareable Collections from Saved Posts" (the app imports Instagram, Are.na, YouTube, Pinterest + Wikipedia). Titles Renaise set 12-14/15 kept as written.
