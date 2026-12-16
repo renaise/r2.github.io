@@ -103,3 +103,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-15: Extended uncropped cover and hover framing to desktop.
 - 2026-12-15: Prevented crop on case-study imagery, videos and reference previews at all widths.
 - 2026-12-16: Title polish: rememe spelling fixed to "Recomposable Meme Templates"; Moshpit retitled "Shareable Collections from Saved Posts" (the app imports Instagram, Are.na, YouTube, Pinterest + Wikipedia). Titles Renaise set 12-14/15 kept as written.
+- 2026-12-16: Moshpit hook now names every import source (Instagram, Are.na, YouTube, Pinterest + Wikipedia), replacing "Instagram data export".
