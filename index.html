@@ -1629,11 +1629,15 @@
      was cut geometrically; the screen captures ran edge to edge, so page headings, controls
      and carousels met the plate's corners and read as cropped, the hover zoom trimmed another
      1.75% a side, and two 16:10 hover stills lost 10%. Captures now sit whole, inset over the
-     frosted poster, the same box at rest and on hover. Films + art (.bleed) stay full bleed. */
+     frosted poster, the same box at rest and on hover. Films + art (.bleed) stay full bleed,
+     and so does Idler: its film is drawn on one flat ground with its own margin, so a frost only grayed it. */
   .proj:not(.bleed) .media .cover,.proj:not(.bleed) .media .sys{top:10%;left:10%;right:auto;bottom:auto;
     width:80%;height:80%;padding:0;object-fit:contain;object-position:center;border-radius:3px;background:transparent;}
   .proj:not(.bleed) .media .cover.whole,.proj:not(.bleed) .media .sys.whole{background:transparent;}
   .proj:not(.bleed):hover .media .cover{transform:none;}
+  /* Idler's plate is the film's own ground, so nothing darker shows at a sub-pixel edge. */
+  .proj[data-slug="idler"] .media{background:#f2f2f2;}
+  .proj[data-slug="idler"] .media::before,.proj[data-slug="idler"] .media::after{content:none;}
   /* Reference screenshots carry width/height attributes, which beat aspect-ratio
      unless height is released. Without this they rendered 648px tall. */
   .cs-ref img{height:auto;}
@@ -1787,8 +1791,8 @@ document.documentElement.className+=' js';
         <div class="media" aria-hidden="true" style="--poster:url(/stage/luna100/cover.jpg)"><video class="cover fill" data-free src="/stage/luna100/cover.mp4" muted loop playsinline preload="none" poster="/stage/luna100/cover.jpg" aria-label="The Luna100 site: a moving wall of hanging program banners, each a different take on the Luna100 name"></video><img class="sys" src="/stage/luna100/hover.jpg" alt="" loading="lazy"><span class="tag">Event Production</span></div>
         <div class="cols"><div class="c0"><span class="nmw"><b>Luna100</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/luna100.svg);--r:4.667;--lw:5.171em"></span></span><span class="yr">2027</span></div><div class="c1"><span class="t">Producing a Design Program on Life on the Moon</span><br><span class="m">Production Lead · Vasari Institute of Applied Arts</span></div></div>
       </a>
-      <a class="proj feat" data-slug="idler" data-cat="identity website systems" href="https://studioartifice.com/work/idler/">
-        <div class="media" aria-hidden="true" style="--poster:url(/stage/idler/profile-2560.jpg?v=12)"><video class="cover fill" data-free src="/stage/idler/profile.mp4?v=12" muted loop playsinline preload="none" poster="/stage/idler/profile-2560.jpg?v=12" aria-label="Idler’s Skill Profile morphing through the six models, then the Shell turning, the brand’s cube of shape units"></video><img class="sys" src="/stage/idler/shell-light.jpg" alt="" loading="lazy"><span class="tag">Identity + Website</span></div>
+      <a class="proj feat bleed" data-slug="idler" data-cat="identity website systems" href="https://studioartifice.com/work/idler/">
+        <div class="media" aria-hidden="true" style="--poster:url(/stage/idler/card.jpg)"><video class="cover fill" data-free src="/stage/idler/card.mp4" muted loop playsinline preload="none" poster="/stage/idler/card.jpg" aria-label="Idler’s Skill Profile morphing through the six models, then the Shell turning, the brand’s cube of shape units"></video><img class="sys" src="/stage/idler/card-hover.jpg" alt="" loading="lazy"><span class="tag">Identity + Website</span></div>
         <div class="cols"><div class="c0"><span class="nmw"><b>Idler</b><span class="cl" aria-hidden="true" style="--m:url(/assets/logos/idler.svg);--r:5.142;--lw:5.349em"></span></span><span class="yr">2026</span></div><div class="c1"><span class="t">An Identity + Launch Site for AI Agent Training</span><br><span class="m">Brand Designer · New identity + launch site</span></div><p class="lede">Idler builds environments to train + test AI agents. Brands in the category are dark, so the identity is light: 6 geometric units that also draw the site's leaderboards, skill profiles + cost charts. Live at idler.ai, launched in two 2-week sprints.</p></div>
       </a>
       <a class="proj" data-slug="maestro" data-cat="interface" href="/maestro/">
