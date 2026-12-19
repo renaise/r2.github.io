@@ -12,7 +12,7 @@ SITE = "https://renaise.com"
 # Review additions here first. Keep gated and unpublished projects out even if
 # someone adds them to the homepage data.
 SLUGS = (
-    "idler", "osmosis", "soot", "flora", "maestro", "aputure",
+    "luna100", "idler", "osmosis", "soot", "flora", "maestro", "aputure",
     "depictions-of-original-sin", "biota", "studio-artifice", "lighthouse",
     "the-artifact-index", "artifice-brand", "artifactory", "cinebox", "vamos",
     "fielder", "moshpit", "codex-foundry", "mythra", "rememe",

@@ -6,6 +6,7 @@
 
 ## Public case studies
 
+- [Luna100](https://renaise.com/work/luna100/): Producing a Design Program on Life on the Moon. Role: Co-Production with Asimov Collective.
 - [Idler](https://renaise.com/work/idler/): An Identity + Launch Site for AI Agent Training. Role: Brand Designer.
 - [Osmosis](https://renaise.com/work/osmosis/): Identity + Site for Forward Deployed RL. Role: Brand Designer.
 - [SOOT](https://renaise.com/work/soot/): Vector Search with Visual Collections. Role: Lead Product Designer.

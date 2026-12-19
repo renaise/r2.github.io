@@ -113,3 +113,5 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-19: Luna100 added as the first card (event production, per the signed SOW; the client leads identity + programming, so the card makes no design claim). Cover = the banner wall on vasariinstitute.org/luna, 20s loop; hover = that site's link image. Card links straight out.
 - 2026-12-19: Idler cover fixed: it was a white plate on a gray smear with the chart labels against its edges. Film re-rendered at 90% on its own ground (#f2f2f2) as stage/idler/card.mp4 + card.jpg + card-hover.jpg, card is .bleed. The old profile.mp4 stays for /digital-platforms.
 - 2026-12-19: Luna100 card credits event production to Asimov Collective (Renaise); her role stays Production Lead.
+- 2026-12-19: Luna100 role line is now "Co-Production with Asimov Collective" (Renaise), replacing the Production Lead line.
+- 2026-12-19: Luna100 has its own page (/luna100, /work/luna100), public facts from vasariinstitute.org/luna only; its card opens that page instead of leaving the site. Bungees card: current cover (bold wordmark) + "A Multiplayer Agent Habitat".
