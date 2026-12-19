@@ -107,3 +107,5 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-19: Signature writes itself in pen order (33 sequential SVG masks) on load, hover and focus.
 - 2026-12-19: Bungies renamed Bungees; card links to bungees.codexfoundry.com; cover swapped for the Bungees site's own, since the old art had "bungies" in it.
 - 2026-12-19: Idler wordmark added to the Idler cover (top left of the white plate), at rest and on hover.
+- 2026-12-19: Idler wordmark removed from the Idler cover again (Renaise); the logo lives in the row under the card only.
+- 2026-12-19: Signature keeps a faint ghost of itself while it writes, so it never goes blank (Renaise).
