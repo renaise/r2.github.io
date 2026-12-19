@@ -19,11 +19,11 @@ Card covers and alternate previews show the whole frame on phone and desktop; re
 
 Phone layout has a larger search field, balanced filter rows, and tighter card spacing.
 
-The Bungies homepage card links to the standalone browser-local prototype.
+The Bungees homepage card links to https://bungees.codexfoundry.com.
 
-The Bungies card uses the supplied rabbit artwork as its cover.
+The Bungees card uses the cover built by the Bungees site (its og.png).
 
-Bungies replaces AFXBOT on the homepage, with one bottom-left In development badge.
+Bungees replaces AFXBOT on the homepage, with one bottom-left In development badge.
 
 Six Artists, One Brief is the case-study title; The Depictions of Original Sin is the film title; Google Labs / Flow remains credited.
 
@@ -104,3 +104,6 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-15: Prevented crop on case-study imagery, videos and reference previews at all widths.
 - 2026-12-16: Title polish: rememe spelling fixed to "Recomposable Meme Templates"; Moshpit retitled "Shareable Collections from Saved Posts" (the app imports Instagram, Are.na, YouTube, Pinterest + Wikipedia). Titles Renaise set 12-14/15 kept as written.
 - 2026-12-16: Moshpit hook now names every import source (Instagram, Are.na, YouTube, Pinterest + Wikipedia), replacing "Instagram data export".
+- 2026-12-19: Signature writes itself in pen order (33 sequential SVG masks) on load, hover and focus.
+- 2026-12-19: Bungies renamed Bungees; card links to bungees.codexfoundry.com; cover swapped for the Bungees site's own, since the old art had "bungies" in it.
+- 2026-12-19: Idler wordmark added to the Idler cover (top left of the white plate), at rest and on hover.
