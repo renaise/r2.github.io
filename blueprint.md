@@ -109,3 +109,5 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-19: Idler wordmark added to the Idler cover (top left of the white plate), at rest and on hover.
 - 2026-12-19: Idler wordmark removed from the Idler cover again (Renaise); the logo lives in the row under the card only.
 - 2026-12-19: Signature keeps a faint ghost of itself while it writes, so it never goes blank (Renaise).
+- 2026-12-19: Signature's faint ghost removed (Renaise); on hover the old ink lifts just ahead of the pen instead, so it still never empties.
+- 2026-12-19: Luna100 added as the first card (event production, per the signed SOW; the client leads identity + programming, so the card makes no design claim). Cover = the banner wall on vasariinstitute.org/luna, 20s loop; hover = that site's link image. Card links straight out.
