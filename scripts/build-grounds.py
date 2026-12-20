@@ -7,6 +7,9 @@ eight frames of its film and its hover image are pooled, strong colors count for
 five that win are laid as soft pools near where they sit in the picture. Lightness is held to
 one band, so no plate is much brighter than its neighbor. A project with no color stays gray.
 
+The plate's opacity (--go on the card, written into index.html) follows the work in front of it:
+.25 behind a black cover up to .65 behind a white one, so a plate is never louder than its cover.
+
 Run after a cover changes:  python3 scripts/build-grounds.py [slug ...]
 Needs pillow, numpy and ffmpeg.
 """
@@ -77,9 +80,9 @@ def ground(files, seed):
         w = np.exp(-d2 / (2 * .4 ** 2))[..., None] * (.6 + .4 * (mass[i] / mass.max()) ** .5)
         field += w * np.array([L[rank], *c]); total += w
     out = to_rgb(field / total) + np.random.default_rng(1).uniform(-.5, .5, (H, W, 1))   # half a level of noise: no banding
-    return Image.fromarray(out.round().clip(0, 255).astype('uint8')), strong
+    return Image.fromarray(out.round().clip(0, 255).astype('uint8')), strong, .25 + .4 * float(lab[:, 0].mean())
 
-only = set(sys.argv[1:])
+only = set(sys.argv[1:]); page = src
 for card in re.finditer(r'<a class="proj[^>]*>\s*<div class="media".*?</div>', src, re.S):
     t = card.group(0); slug = re.search(r'data-slug="([^"]+)"', t); slug = slug.group(1) if slug else 'bungees'
     if only and slug not in only: continue
@@ -87,6 +90,10 @@ for card in re.finditer(r'<a class="proj[^>]*>\s*<div class="media".*?</div>', s
     for u in re.findall(r'(?:src|poster)="(/[^"?]+)', t):
         f = ROOT / u.lstrip('/')
         if f.exists() and f not in files: files.append(f)
-    im, strong = ground(files, 7)
+    im, strong, go = ground(files, 7)
     out.parent.mkdir(parents=True, exist_ok=True); im.save(out, quality=90, subsampling=0)
-    print(f'{slug:28} {len(files)} sources  color {strong:.3f}  {out.stat().st_size / 1024:.1f} KB')
+    new, n = re.subn(r'(--ground:url\([^)]*\))(?:;--go:[\d.]+)?', rf'\g<1>;--go:{go:.2f}', t)
+    assert n == 1, slug
+    page = page.replace(t, new)
+    print(f'{slug:28} {len(files)} sources  opacity {go:.2f}  color {strong:.3f}  {out.stat().st_size / 1024:.1f} KB')
+(ROOT / 'index.html').write_text(page)

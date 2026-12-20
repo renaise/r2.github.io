@@ -166,6 +166,8 @@ a `--rule` token, chosen so the dot pitch could be spaced to 7px. **No such toke
 gradient of its project's own colors.** There are no full-bleed cards. The gradient is
 `stage/<slug>/ground.jpg`, written by `scripts/build-grounds.py` from the cover, its film and its
 hover image: strong colors win, lightness stays in one band, and work with no color gets gray.
+The script also writes the plate's opacity, `--go`, onto the card: .25 behind a black cover up to .65
+behind a white one, so a plate is never louder than its cover.
 Run the script when a cover changes or a card is added, and point the card's `--ground` at the file.
 
 Most are a video recorded or cut to close its own loop; `biota` is the only still left, so check
