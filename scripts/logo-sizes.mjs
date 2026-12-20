@@ -25,7 +25,7 @@ await pg.setViewport({ width: 1440, height: 900 });
 await pg.goto(URL, { waitUntil: 'networkidle2' });
 const rows = await pg.evaluate(async () => {
   const out = [];
-  for (const a of document.querySelectorAll('.proj[data-slug]')) {
+  for (const a of document.querySelectorAll('#work .proj')) {
     const cl = a.querySelector('.c0 .nmw:not(.glyph) .cl'); if (!cl) continue;
     const st = cl.getAttribute('style');
     const url = getComputedStyle(cl).webkitMaskImage.slice(5, -2);
@@ -43,7 +43,7 @@ const rows = await pg.evaluate(async () => {
     const coverage = cov / ((x1 - x0 + 1) * (y1 - y0 + 1));
     const r = +st.match(/--r:([\d.]+)/)[1];
     const lw = +(st.match(/--lw:([\d.]+)em/) || [, 6])[1];
-    out.push({ slug: a.dataset.slug, r, lw, iw, ih, coverage, style: st });
+    out.push({ slug: a.dataset.slug || 'bungees', r, lw, iw, ih, coverage, style: st });
   }
   return out;
 });
@@ -55,7 +55,7 @@ const OPTICAL = {
 };
 const med = a => [...a].sort((x, y) => x - y)[Math.floor(a.length / 2)];
 const raw = rows.map(m => Math.pow(m.iw / m.ih, P) * Math.pow(m.coverage, -Q) * (OPTICAL[m.slug] || 1));
-const C = med(rows.map(m => m.lw / m.r)) / med(rows.map((m, i) => raw[i] / m.r));
+const C = med(rows.map((m, i) => m.lw / raw[i]));   // the scale the set already shares, so a new logo never resizes the rest
 let html = fs.readFileSync('index.html', 'utf8');
 for (const [i, m] of rows.entries()) {
   const lw = C * raw[i];
