@@ -162,11 +162,12 @@ a `--rule` token, chosen so the dot pitch could be spaced to 7px. **No such toke
 
 ## The plate
 
-Behind every cover sits a blurred `scale(1.25)` copy of the same asset — the frost — so
-non-16:9 covers never sit on dead space. Covers are `object-fit:contain`, 6% padding,
-butted bottom.
+**Every cover is framed the same way (2026-12-19): whole, set in 10% (6% on phones) on a soft
+gradient of its project's own colors.** There are no full-bleed cards. The gradient is
+`stage/<slug>/ground.jpg`, written by `scripts/build-grounds.py` from the cover, its film and its
+hover image: strong colors win, lightness stays in one band, and work with no color gets gray.
+Run the script when a cover changes or a card is added, and point the card's `--ground` at the file.
 
-**As of 2026-08-25 every cover is `.fill`** (`object-fit:cover`, no padding), edge to edge.
 Most are a video recorded or cut to close its own loop; `biota` is the only still left, so check
 the element before assuming a card has a video to drive. `lighthouse` was re-derived from
 `lighthousehq.com` on 2026-09-11 and its still had gone stale the same way the Artifact Index's

@@ -115,3 +115,4 @@ Lead with delivered systems + individual scope, without invented business metric
 - 2026-12-19: Luna100 card credits event production to Asimov Collective (Renaise); her role stays Production Lead.
 - 2026-12-19: Luna100 role line is now "Co-Production with Asimov Collective" (Renaise), replacing the Production Lead line.
 - 2026-12-19: Luna100 has its own page (/luna100, /work/luna100), public facts from vasariinstitute.org/luna only; its card opens that page instead of leaving the site. Bungees card: current cover (bold wordmark) + "A Multiplayer Agent Habitat".
+- 2026-12-19: All 22 grid covers inset on a gradient of their own project's colors (Renaise: "gradient blur across all of them with an inset cover"). .bleed is gone, Idler, Original Sin, Artifice + rememe included; gradients from scripts/build-grounds.py, no live blur.
