@@ -162,13 +162,11 @@ a `--rule` token, chosen so the dot pitch could be spaced to 7px. **No such toke
 
 ## The plate
 
-**Every cover is framed the same way (2026-12-19): whole, set in 10% (6% on phones) on a soft
-gradient of its project's own colors.** There are no full-bleed cards. The gradient is
-`stage/<slug>/ground.jpg`, written by `scripts/build-grounds.py` from the cover, its film and its
-hover image: strong colors win, lightness stays in one band, and work with no color gets gray.
-The script also writes the plate's opacity, `--go`, onto the card: .25 behind a black cover up to .65
-behind a white one, so a plate is never louder than its cover.
-Run the script when a cover changes or a card is added, and point the card's `--ground` at the file.
+**Every cover is framed the same way (2026-12-19): whole, set in 10% (6% on phones) on a blurred
+copy of itself.** There are no full-bleed cards. The plate is the card's own poster (`--poster`),
+scaled 1.25 and blurred 34px at 1.15 saturation, so its hues are the creative's own. Computed
+gradients were tried the same day and rejected: do not pick or invent plate colors.
+`scripts/build-grounds.py` and the `stage/<slug>/ground.jpg` files are unused leftovers of that.
 
 Most are a video recorded or cut to close its own loop; `biota` is the only still left, so check
 the element before assuming a card has a video to drive. `lighthouse` was re-derived from
