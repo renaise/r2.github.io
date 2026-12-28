@@ -1,5 +1,10 @@
 # renaise.com — context log
 
+## 2026-12-27 · Lore opens from Timeline of Work only
+
+- The wordmark goes home (`/`) and a click on the globe goes nowhere; it still drags to turn. The rail's
+  Timeline of Work is the one link to lore.renaise.com.
+
 ## 2026-10-04 · Aputure: context, sections, /aputure
 
 - Slug `industrial-lighting` → `aputure` (card, #cs-data, search terms, `stage/aputure/`,
