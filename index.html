@@ -945,7 +945,7 @@
   .cs-ledger-link dd a:hover{color:var(--accent);}
   .cs-ledger-link .ar{display:inline-block;width:.6em;height:.6em;}
   .cs-ledger-link .ar svg{display:block;width:100%;height:100%;}
-  .cs-ledger dt{font-size:.72rem;letter-spacing:0;text-transform:none;opacity:.6;
+  .cs-ledger dt{font-size:.72rem;letter-spacing:0;text-transform:none;opacity:.87;
     color:var(--sw4);margin:0 0 .4rem;}
   .cs-ledger dd{margin:0;color:var(--sw2);}
   .cs-ledger .yr{font-variant-numeric:tabular-nums;}
@@ -1656,6 +1656,8 @@
      style across every case study (2026-12-07, Renaise: "more legible"). */
   .cs figcaption:not(.cs-prim){font-size:.8rem;line-height:1.5;color:var(--sw3);opacity:1;}
   .cs .cs-lbl{opacity:.9;}
+  /* Labels sit at 4.5:1. The light page has less room, so there they take a darker alpha. */
+  :root[data-theme="light"] .cs .cs-lbl,:root[data-theme="light"] .cs .cs-ledger dt{opacity:1;color:rgba(100,100,100,0.97);}
   .cs-refs--maestro .cs-ref-head small{font-size:.72rem;}
   .cs-ref span,.cs-sec .cs-ref p,.cs-refs--maestro .cs-ref-bullets{font-size:.8rem;color:var(--sw3);}
   /* Phone (2026-12-07, Renaise: "format the phone better"). The mark stacks over the

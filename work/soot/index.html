@@ -23,7 +23,7 @@
      invented its own scale would read as a different site. */
   :root{
     --ink:#5c5c5c;
-    --sw2:rgba(92,92,92,0.90); --sw3:rgba(92,92,92,0.72); --sw4:rgba(92,92,92,0.58);
+    --sw2:rgba(92,92,92,0.90); --sw3:rgba(92,92,92,0.90); --sw4:rgba(92,92,92,0.90);
     --accent:#2e2e2e; --bg1:#ebebeb; --tile:#101010;
     --line:rgba(92,92,92,0.42);
     --gut:1.4rem;
@@ -31,18 +31,18 @@
     --serif:"Times New Roman",Times,serif;
     --prose:clamp(.8rem,.72rem + .22vw,.92rem);
     --prose-lh:1.38;
-    --prose-ink:rgba(92,92,92,0.78);
+    --prose-ink:rgba(92,92,92,0.90);
   }
   :root[data-theme="dark"]{
     --ink:#b0b0b0;
-    --sw2:rgba(176,176,176,0.90); --sw3:rgba(176,176,176,0.72); --sw4:rgba(176,176,176,0.58);
+    --sw2:rgba(176,176,176,0.90); --sw3:rgba(176,176,176,0.72); --sw4:rgba(176,176,176,0.70);
     --accent:#ffffff; --bg1:#161718; --line:rgba(176,176,176,0.42);
     --prose-ink:rgba(176,176,176,0.78);
   }
   @media(prefers-color-scheme:dark){
     :root:not([data-theme]){
       --ink:#b0b0b0;
-      --sw2:rgba(176,176,176,0.90); --sw3:rgba(176,176,176,0.72); --sw4:rgba(176,176,176,0.58);
+      --sw2:rgba(176,176,176,0.90); --sw3:rgba(176,176,176,0.72); --sw4:rgba(176,176,176,0.70);
       --accent:#ffffff; --bg1:#161718; --line:rgba(176,176,176,0.42);
       --prose-ink:rgba(176,176,176,0.78);
     }
