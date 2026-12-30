@@ -250,3 +250,6 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Fielder, Vamos + Prompting Playbook refilmed from the live sites. The Playbook has 46 pages and a new fourth chapter on the history of generative media.
 - Information explains web to world; footnote 1 points to it.
 - /cd pass: footnote links are underlined, CV links fill their row for taps, light --sw3 is .97 so years + roles pass AA.
+- Fielder, Specimen, Vamos + Prompting Playbook updated from their live sites. Fielder: Are.na shelves (credited to their owners), depth, new controls; stills use the museum sets, not other people's channels. Specimen: 300 families, timeline of 135 (1495 to 2025). Playbook: the 3D cover.
+- Vamos now shows and links url-fk-vamos.pages.dev, the rebuilt prototype (Map, Places, Days, Budget). The live cursors, month still and Plan my day are gone from the copy because they are gone from the app. digital-platforms/v2 still uses the old stills, so fielder/focus.webp and vamos/month.webp stay.
+- Studio Artifice card: hover shows the office; with a mouse, the picture opens office.studioartifice.com (`data-go` on .media) and the title opens the case study. The case study links to the office too.
