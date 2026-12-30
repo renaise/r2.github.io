@@ -49,7 +49,7 @@ await p.addStyleTag({ content: `
   .sig.globe{width:${W}px!important;height:${BOX}px!important;max-height:none!important;min-height:0!important;flex:none!important;margin:0!important}
   .wrap,#cs{display:none!important}` });
 await p.waitForFunction(() => window.__g3 && window.__g3.tiles.length, { timeout: 20000 });
-await p.evaluate(async () => { const i = new Image(); i.src = '/stage/globe/atlas.webp?v=26'; await i.decode(); });
+await p.evaluate(async () => { const i = new Image(); i.src = '/stage/globe/atlas.webp?v=27'; await i.decode(); });
 await p.evaluate(() => { window.__g3.stop(); });
 await new Promise(r => setTimeout(r, 800));
 

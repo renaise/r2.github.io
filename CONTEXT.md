@@ -235,7 +235,9 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 ## 2026-12-30
 - Studio Artifice: hover = the vertical lockup on the cover's gray (lockup.webp). Case study rewritten around web to world; its facts come from brand.studioartifice.com and the Work index.
 - Prompting Playbook (manual.studioartifice.com) added after Specimen: card, case study, routes. Cover = the live book's pages turning, filmed 2026-12-30; refilm if the book's cover changes.
-- Prompting Playbook refilmed from the newest build of the book; title is now "A 32-Page Guide to Image Prompts" (Renaise: the subtitle read as slop).
+- Prompting Playbook refilmed from the newest build of the book; title is "ELI5 Generative Media", her wording.
 - Artifice Store follows the shop's 12-30 set: campaign.mp4 (pairs of model shots on white), zip jacket, tank top + cigarette case in, sticker sheet out.
 - Fielder, Moshpit + Codex Foundry covers refilmed from the live sites on 2026-12-30.
 - Luna100: cover at half speed (interpolated to 30fps); role = Design Producer via Studio Artifice; the weekend + format lists are out.
+- Globe: at most 8 images per project (CAP in stage/globe/build-atlas.py) so no project dominates; the newer projects are in, gradient grounds are out.
+- Vamos: 5 design system shots, and a second link to worldsite-vamos.pages.dev/design-system through the new optional `more` field in cs-data.

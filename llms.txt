@@ -23,7 +23,7 @@
 - [RELIQUARY](https://renaise.com/work/artifactory/): A Browser Tool for Making 3D Embeds. Role: Designer + Developer.
 - [CineBox](https://renaise.com/work/cinebox/): A Film Reference Search by Mood + Color. Role: Designer + Developer.
 - [Specimen](https://renaise.com/work/specimen/): A Gallery + History of Typefaces. Role: Designer + Developer.
-- [Prompting Playbook](https://renaise.com/work/prompting-playbook/): A 32-Page Guide to Image Prompts. Role: Author + Designer.
+- [Prompting Playbook](https://renaise.com/work/prompting-playbook/): ELI5 Generative Media. Role: Author + Designer.
 - [Vamos](https://renaise.com/work/vamos/): A Trip Planner for Groups. Role: Design Director.
 - [Fielder](https://renaise.com/work/fielder/): An Image Map That Runs in the Browser. Role: Designer + Developer.
 - [Moshpit](https://renaise.com/work/moshpit/): Shareable Collections from Saved Posts. Role: Designer + Developer.

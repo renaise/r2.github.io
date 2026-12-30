@@ -16,9 +16,9 @@ from PIL import Image
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); G = f'{R}/stage/globe'
 TILE, COLS = 160, 16; TW, TH = 160, 120  # every tile the same 4:3 shape: the cohesion
 html = open(f'{R}/index.html').read()
-slugs = re.findall(r'<a class="proj" data-slug="([^"]+)"', html)
+slugs = re.findall(r'<a class="proj[^"]*" data-slug="([^"]+)"', html)
 SKIP_SLUG = {'depictions-of-original-sin'}            # the six artists' film
-SKIP_FILE = re.compile(r'(system|clusters|before|/globe/|atlas|og\.|favicon|frame-\d|show-\d|/art/|artifice-brand/plate|shell-turn|shell-card)', re.I)  # artifacts come from src/objects once
+SKIP_FILE = re.compile(r'(system|clusters|before|/globe/|atlas|og\.|favicon|frame-\d|show-\d|/art/|/ground\.|artifice-brand/plate|shell-turn|shell-card)', re.I)  # artifacts come from src/objects once
 # Removed from the site (2026-11-23). A tile must not point at a file that 404s.
 # official/ is the Idler kit and third-party references. cover.webp, cover-motion
 # and -v2 are poster duplicates. soot/08.jpg is the case poster; 08.mp4 stays.
@@ -32,13 +32,14 @@ DENY = re.compile(
     r'|vector-dials\.webp'
     r'|-v2\.(?:jpe?g|png|webp|mp4)'
     r'|cover-motion\.(?:jpe?g|png|webp|mp4)'
-    r'|cover\.webp'
+    r'|cover\.webp|fielder/rest\.jpg|moshpit/cover@2x|artifice-store/(cover|worn|small)\.'
     r'|soot/08\.jpe?g)',
     re.I)
 def dhash(im):
     g = im.convert('L').resize((17, 16), Image.LANCZOS); px = list(g.getdata())
     return sum(1 << i for i in range(256) if px[(i // 16) * 17 + i % 16] > px[(i // 16) * 17 + i % 16 + 1])
 
+CAP = 8  # images per project (2026-12-30, Renaise: more of a mix); past it, a spread across its files
 tmp = tempfile.mkdtemp(); tiles = []; hashes = []; zooms = []; vids = []  # vids: what plays when a tile opens  # zooms: the full image behind each tile, for the hover zoom
 
 def fit43(im):
@@ -78,7 +79,8 @@ for slug in slugs:
             p = os.path.join(root, f)
             if SKIP_FILE.search(p) or DENY.search(p): continue
             if re.search(r'\.(jpe?g|png|webp)$', f, re.I): files.append(('img', p))
-            elif f.endswith('.mp4'): files += [('mp4', p, 0.6), ('mp4', p, 2.5)]
+            elif f.endswith('.mp4'): files += [('mp4', p, t) for t in (0.6, 5)]
+    mine = []
     for src in files:
         try:
             if src[0] == 'mp4':
@@ -93,11 +95,13 @@ for slug in slugs:
             if hi - lo < 24: continue
             h = dhash(im)
             if any(bin(h ^ o).count('1') < 34 for o in hashes): continue
-            hashes.append(h)
-            tiles.append((slug, fit43(im), os.path.relpath(src[1], f'{R}/stage'))); zooms.append(im)
-            vids.append([os.path.relpath(src[1], f'{R}/stage'), src[2]] if src[0] == 'mp4' else None)
+            hashes.append(h); mine.append((im, os.path.relpath(src[1], f'{R}/stage'), src[2] if src[0] == 'mp4' else None))
         except Exception as e:
             print('skip', src[1], e)
+    room = CAP - sum(1 for t in tiles if t[0] == slug)
+    if len(mine) > room: mine = [mine[round(i * (len(mine) - 1) / max(1, room - 1))] for i in range(room)]
+    for im, rel, at in mine:
+        tiles.append((slug, fit43(im), rel)); zooms.append(im); vids.append([rel, at] if at is not None else None)
 
 # hover zoom: each tile's own image at up to 720px, loaded only when that tile opens
 Z = f'{G}/z'; os.makedirs(Z, exist_ok=True)
@@ -119,7 +123,7 @@ for i, (_, im, _) in enumerate(tiles):
 atlas.save(f'{G}/atlas.png')
 subprocess.run(['cwebp', '-quiet', '-q', '84', f'{G}/atlas.png', '-o', f'{G}/atlas.webp'], check=True)
 os.remove(f'{G}/atlas.png')
-names = dict(re.findall(r'"([a-z0-9-]+)": \{"name": "([^"]+)"', html))
+names = dict(re.findall(r'"([a-z0-9-]+)": ?\{"name": ?"([^"]+)"', html))
 json.dump({'tile': TILE, 'cols': COLS, 'slugs': [t[0] for t in tiles], 'labels': [names.get(t[0], t[0]) for t in tiles],
            'rects': rects, 'src': [t[2] for t in tiles], 'ar': ars, 'vid': [v and v + [vid_ar(v[0])] for v in vids]}, open(f'{G}/atlas.json', 'w'))
 from collections import Counter
