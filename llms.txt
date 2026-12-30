@@ -17,7 +17,7 @@
 - [Biota](https://renaise.com/work/biota/): An AI Image + Video App Built on Templates. Role: Designer + Developer.
 - [Studio Artifice](https://renaise.com/work/studio-artifice/): Brand Identity + Site for Studio Artifice. Role: Founder + Creative Director.
 - [Lighthouse](https://renaise.com/work/lighthouse/): An Identity + Website for U.S. Work Visas. Role: Lead Designer.
-- [The Artifact Index](https://renaise.com/work/the-artifact-index/): A Public Archive of Creative Process. Role: Creative Director.
+- [The Artifact Index](https://renaise.com/work/the-artifact-index/): The Artifacts of Science Fiction. Role: Creative Director.
 - [Artifice NYC](https://renaise.com/work/artifice-brand/): An Identity for a Cultural Research Nonprofit. Role: Creative Director.
 - [RELIQUARY](https://renaise.com/work/artifactory/): A Browser Tool for Making 3D Embeds. Role: Designer + Developer.
 - [CineBox](https://renaise.com/work/cinebox/): A Film Reference Search by Mood + Color. Role: Designer + Developer.
