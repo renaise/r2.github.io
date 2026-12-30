@@ -461,10 +461,12 @@ on a phone). Each type step is drawn at its real size, with one spec line under 
 order Face, Weight, Size, Leading, Tracking; on a phone the ladder shrinks together so the
 largest step is 11vw. Add a project by adding data to `system`, not markup.
 
-**Faces.** Sorts Mill Goudy, Chivo Mono, JetBrains Mono and Geist are open fonts, served from
-`fonts/specimen/`. Tekio, PX Grotesk, Exposure, Neue Haas, PP Neue Montreal, Helvetica Now,
-FT System, Lab Grotesque and Diatype Rounded are licensed: the page names them and sets the
-sample in the visitor's copy, or Diatype. Don't upload trial or licensed files.
+**Faces.** Every sample is drawn in an open-license font served from `fonts/specimen/`, with its
+license in `fonts/specimen/licenses/`. Paid brand faces are named, and the tile says what stands in:
+Tekio = Hanken Grotesk, PX Grotesk = Space Grotesk, Helvetica Now + Neue Haas = Inter Tight,
+Exposure = Newsreader, Diatype Rounded = Varela Round, FT System = Onest, Lab Grotesque Mono = DM Mono,
+PP Neue Montreal = Instrument Sans (`STAND` in `systemBlock()`). Don't upload trial or licensed files,
+and don't rasterize them: the 205TF trial also bars published pictures.
 
 **Sources.** Idler `id-idler.pages.dev`; Artifice NYC `brand.artificenyc.org`; Studio Artifice
 `brand.studioartifice.com`; Maestro `id-maestro.pages.dev`; Biota the app's own tokens; SOOT

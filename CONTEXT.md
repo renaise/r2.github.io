@@ -254,5 +254,8 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Vamos shows and links v2 (url-fk-vamosv2.pages.dev), by Renaise's call. The rebuild at url-fk-vamos.pages.dev was shown for a few minutes and rolled back; don't switch to it without asking.
 - Studio Artifice card: hover shows the office; with a mouse, the picture opens office.studioartifice.com (`data-go` on .media) and the title opens the case study. The case study links to the office too.
 - Moshpit refilmed: depth, focus on hover, the picture view menu, Record. Fielder gained its detail view. Prompting Playbook checked, no change since the last film.
+- Hover covers are brand posters (Renaise): Fielder = the Visual Researcher rabbit (`fielder/rest.jpg`), Vamos = the ring over the sea (`vamos/cover-still.webp`), Moshpit = its own opening screen (`moshpit/pit.webp`).
+- Prompting Playbook redesigned that day (black and white walking figure, serif text): new film, stills + case study text. Hover = the leap + giant spread.
+- System samples use open-license stand-ins for paid brand fonts; see DESIGN.md, Faces.
 - System block: one template for all nine identity + design system pages (`systemBlock()`), same groups, order and spec columns (Renaise). Biota has its colors + type from the app's tokens, Studio Artifice its type ladder, SOOT its colors + face. Maestro + Biota are now under Systems. Idler's baked values match its live guidelines again (five accents).
 - Reliquary cover is a new demo film: object, material, light, export, then carving in Edit mode. Filmed one frame at a time on a stepped page clock, so a busy Mac can't make it stutter.
