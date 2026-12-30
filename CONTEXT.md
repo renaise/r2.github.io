@@ -241,7 +241,7 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Luna100: cover at half speed (interpolated to 30fps); role = Design Producer via Studio Artifice; the weekend + format lists are out.
 - Globe: at most 8 images per project (CAP in stage/globe/build-atlas.py) so no project dominates; the newer projects are in, gradient grounds are out.
 - Vamos: 5 design system shots, and a second link to worldsite-vamos.pages.dev/design-system through the new optional `more` field in cs-data.
-- Luna100: six signage images added at Renaise's go-ahead, labeled as mockups in the text.
+- Luna100: six signage images added at Renaise's go-ahead, labeled as mockups in the text. Later that night she removed two, the brick-building banner + the check-in desk; do not bring them back.
 - Artifice Store: the cover film now cuts to the shop website scrolling, and hover shows the site (Renaise: it should reveal the website).
 - Codex Foundry's year is 2025 (Renaise).
 - Artifice Store: the film opens on the website, hover is the hat front + back (her order). About text = New York market research; sources: pfnyc.org fashion report (Sept 2024), the store's own 2026-11-13 price comparison, Who What Wear on NYFW spring 2027.
