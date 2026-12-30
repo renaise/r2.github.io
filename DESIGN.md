@@ -59,7 +59,7 @@ makes.
 |---|---|---|
 | `--ink` | `#b0b0b0` | `#4a4a4a` |
 | `--sw2` body, nav, values | ink α .96 | `rgb(76,76,76)` α .98 |
-| `--sw3` | ink α .86 | α .92 |
+| `--sw3` | ink α .86 | α .97 |
 | `--sw4` labels, clock, wordmark | ink α .80 | α .86 |
 | `--sw5` | ink α .74 | α .82 |
 | `--prose-ink` running copy | ink α .92 | `rgb(70,70,70)` α .94 |

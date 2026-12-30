@@ -249,3 +249,4 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Symbiota: same original film (biota_fish.mp4), only the frames where the whole fish is in view, slowed and played out and back, so nothing is cut and the loop has no ghost.
 - Fielder, Vamos + Prompting Playbook refilmed from the live sites. The Playbook has 46 pages and a new fourth chapter on the history of generative media.
 - Information explains web to world; footnote 1 points to it.
+- /cd pass: footnote links are underlined, CV links fill their row for taps, light --sw3 is .97 so years + roles pass AA.
