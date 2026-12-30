@@ -14,7 +14,7 @@ SITE = "https://renaise.com"
 SLUGS = (
     "luna100", "idler", "osmosis", "soot", "flora", "maestro", "aputure",
     "depictions-of-original-sin", "biota", "studio-artifice", "lighthouse",
-    "the-artifact-index", "artifice-brand", "artifice-store", "artifactory", "cinebox", "specimen", "vamos",
+    "the-artifact-index", "artifice-brand", "artifice-store", "artifactory", "cinebox", "specimen", "prompting-playbook", "vamos",
     "fielder", "moshpit", "codex-foundry", "mythra", "rememe",
 )
 SECTIONS = ("problem", "process", "solution", "impact")

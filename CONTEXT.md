@@ -231,3 +231,7 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Footer wordmark: the same aberration, inside its shader (uniform o = spread). Opens on scroll into view, wider on hover, static under reduced motion.
 - The Artifact Index title: The Artifacts of Science Fiction. Maestro cover refilmed with the phone filling its frame (the patron app reserves a 15px scrollbar gutter inside the preview iframe; removed for filming only).
 - Artifice Store (store.artificenyc.org) added after Artifice NYC: card, case study, routes. Images are the ones live on the shop on 2026-12-29 (AI-generated models, said in the case study text; captions do not show on the page). Status is In development because the shop lists every item as not available to order.
+
+## 2026-12-30
+- Studio Artifice: hover = the vertical lockup on the cover's gray (lockup.webp). Case study rewritten around web to world; its facts come from brand.studioartifice.com and the Work index.
+- Prompting Playbook (manual.studioartifice.com) added after Specimen: card, case study, routes. Cover = the live book's pages turning, filmed 2026-12-30; refilm if the book's cover changes.
