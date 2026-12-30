@@ -222,3 +222,5 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Signature: aberration fringe under the ink (.sig-mk .ab), red inside, blue outside. It opens once the ink dries; hover widens it.
 - Globe reshuffled: atlas.json `order`, written by stage/globe/shuffle.py (run after build-atlas.py, any seed). No tile sits beside one from its own project.
 - Phone links row: 1rem, one line, 44px targets.
+- Maestro re-recorded from the live builds (app-*.mp4, p-maestrocms with the clock set to 2026-10-18 18:10, the member app's own demo date, so both sides show the same concert). Cover = staff portal + member app; hover = the identity board, whose film moved into the story. Copy follows: the CMS section is now called Platform.
+- Osmosis title: Identity + Site for an RL Lab.
