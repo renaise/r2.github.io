@@ -19,7 +19,7 @@
 - [Lighthouse](https://renaise.com/work/lighthouse/): An Identity + Website for U.S. Work Visas. Role: Lead Designer.
 - [The Artifact Index](https://renaise.com/work/the-artifact-index/): A Public Archive of Creative Process. Role: Creative Director.
 - [Artifice NYC](https://renaise.com/work/artifice-brand/): An Identity for a Cultural Research Nonprofit. Role: Creative Director.
-- [ARTIFACTORY](https://renaise.com/work/artifactory/): A Browser Tool for Making 3D Embeds. Role: Designer + Developer.
+- [RELIQUARY](https://renaise.com/work/artifactory/): A Browser Tool for Making 3D Embeds. Role: Designer + Developer.
 - [CineBox](https://renaise.com/work/cinebox/): A Film Reference Search by Mood + Color. Role: Designer + Developer.
 - [Specimen](https://renaise.com/work/specimen/): A Gallery + History of Typefaces. Role: Designer + Developer.
 - [Vamos](https://renaise.com/work/vamos/): A Trip Planner for Groups. Role: Design Director.

@@ -212,3 +212,5 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Specimen (specimen.studioartifice.com) added after ARTIFACTORY: card, case study, /specimen, /work/specimen. Cover = the live site recorded (stage/specimen/cover.mp4), hover = the Relations view.
 - ARTIFACTORY cover re-shot in Object mode, the view the tool opens in now: stage/artifactory/object.mp4, hover object-end.webp. The Edit mode recording (edit.mp4) stays unreferenced.
 - build-public-index.py and sync-work-pages.py escape apostrophes differently, so running one rewrites pages the other wrote. Only commit the pages you meant to change.
+- Specimen card, same night: the Artifice mark is off it; the name is a serif wordmark (assets/logos/specimen.svg, Libre Caslon Text 540, outlined). Cover = Specimen's own social thumbnail, redrawn at 16:9 from that repo's cover/cover.html; the site recording moved into the case study as tour.mp4.
+- ARTIFACTORY now reads RELIQUARY on renaise.com (Renaise). Name only: the slug, /artifactory, stage/artifactory and the live link (artifactory.codexfoundry.com) are unchanged.
