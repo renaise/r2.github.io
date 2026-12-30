@@ -1,5 +1,6 @@
 """One GIF palette for the social card. Colorful pixels are weighted up, so the signature's fringe and
 the posters keep their hue, and the page ground (#161718) is always an exact entry.
+Also stops if any frame's brightness jumps from its neighbor's, which is what a flicker looks like.
 Usage: python3 scripts/og-palette.py <frames dir> <out.png>"""
 import glob
 import sys
@@ -8,10 +9,15 @@ from PIL import Image
 
 frames, out = sys.argv[1:3]
 fs = sorted(glob.glob(frames + '/f*.png'))
+lum = np.array([np.array(Image.open(f).convert('L').resize((300, 158), Image.BOX)).mean() for f in fs])
+jump = np.abs(np.roll(lum, -1) - lum)
+print('largest brightness jump between frames: %.3f' % jump.max())
+if jump.max() > .5:
+    sys.exit('flicker at ' + fs[int(jump.argmax())])
 a = np.concatenate([np.array(Image.open(f).convert('RGB').resize((600, 315))).reshape(-1, 3)
                     for f in fs[::max(1, len(fs) // 28)]]).astype(int)
 im = Image.open(fs[0]).convert('RGB').resize((1200, 630))
-sig = np.array(im)[20:145, 430:780].reshape(-1, 3).astype(int)
+sig = np.array(im)[265:365, 470:730].reshape(-1, 3).astype(int)
 sat = lambda x: x.max(1) - x.min(1)
 rng = np.random.default_rng(1)
 pick = lambda x, n: x[rng.integers(0, len(x), n)]

@@ -263,8 +263,8 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Maestro is identity only (Renaise): cover = the identity board, hover = the guidelines cover, filed under Identity + Design systems. The staff portal, member app, Lab and software references are out of the case study; their files stay in stage/maestro because digital-platforms/v2 uses some.
 - Reliquary hover = its current opening screen, the peeled sphere (peeled.webp). Playbook refilmed after its same-day type change (Newsreader, circles in place of hexagons).
 
-## 2026-12-30 · Social card: signature on top, slower
+## 2026-12-30 · Social card: signature at the center
 - Preview title is "Renaise · Creative Director" (og:title + twitter:title). The browser tab title is unchanged.
-- `scripts/og-globe.mjs` now writes `assets/og-signature.{gif,mp4,jpg}`: the rail's signature with its color fringe above the live globe, one turn in 28s (was 14s). It starts on the Luna100 posters because most apps show only the first frame; `START` moves it.
-- `scripts/og-palette.py` builds the GIF palette. ffmpeg's own palette turned the fringe gray.
-- New file names on purpose, so apps that cached the old card fetch this one. The old og-globe files stay for digital-platforms/v2.
+- `assets/og-signature.{gif,mp4,jpg}`: her signature, small, at the center of the globe. The globe holds 3 times the site's tiles and is dimmed from the middle out. One turn in 28s (was 14s). No tile is highlighted.
+- `scripts/og-globe.mjs` runs it: signature from the live page, frames from `og-globe.py`, palette from `og-palette.py` (ffmpeg's own turned the fringe gray). Chrome is not used for the globe: at this density it dropped tiles and the loop flickered. The palette step stops on a flicker.
+- Maestro's reference logos (Mercury and the like) are left off the card. Bump `?v=` in index.html after a new render. The old og-globe files stay for digital-platforms/v2.
