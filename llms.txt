@@ -6,7 +6,7 @@
 
 ## Public case studies
 
-- [Luna100](https://renaise.com/work/luna100/): Producing a Design Program on Life on the Moon. Role: Co-Production with Asimov Collective.
+- [Luna100](https://renaise.com/work/luna100/): Producing a Design Program on Life on the Moon. Role: Design Producer via Studio Artifice.
 - [Idler](https://renaise.com/work/idler/): An Identity + Launch Site for AI Agent Training. Role: Brand Designer.
 - [Osmosis](https://renaise.com/work/osmosis/): Identity + Site for an RL Lab. Role: Brand Designer.
 - [SOOT](https://renaise.com/work/soot/): Vector Search with Visual Collections. Role: Lead Product Designer.
@@ -19,11 +19,11 @@
 - [Lighthouse](https://renaise.com/work/lighthouse/): An Identity + Website for U.S. Work Visas. Role: Lead Designer.
 - [The Artifact Index](https://renaise.com/work/the-artifact-index/): The Artifacts of Science Fiction. Role: Creative Director.
 - [Artifice NYC](https://renaise.com/work/artifice-brand/): An Identity for a Cultural Research Nonprofit. Role: Creative Director.
-- [Artifice Store](https://renaise.com/work/artifice-store/): A Collection for a Cultural Research Nonprofit. Role: Creative Director.
+- [Artifice Store](https://renaise.com/work/artifice-store/): A Campaign + Collection for a Cultural Research Nonprofit. Role: Creative Director.
 - [RELIQUARY](https://renaise.com/work/artifactory/): A Browser Tool for Making 3D Embeds. Role: Designer + Developer.
 - [CineBox](https://renaise.com/work/cinebox/): A Film Reference Search by Mood + Color. Role: Designer + Developer.
 - [Specimen](https://renaise.com/work/specimen/): A Gallery + History of Typefaces. Role: Designer + Developer.
-- [Prompting Playbook](https://renaise.com/work/prompting-playbook/): A Picture Book About Asking a Computer for a Picture. Role: Author + Designer.
+- [Prompting Playbook](https://renaise.com/work/prompting-playbook/): A 32-Page Guide to Image Prompts. Role: Author + Designer.
 - [Vamos](https://renaise.com/work/vamos/): A Trip Planner for Groups. Role: Design Director.
 - [Fielder](https://renaise.com/work/fielder/): An Image Map That Runs in the Browser. Role: Designer + Developer.
 - [Moshpit](https://renaise.com/work/moshpit/): Shareable Collections from Saved Posts. Role: Designer + Developer.
