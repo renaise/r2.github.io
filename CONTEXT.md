@@ -218,3 +218,7 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Studio Artifice leads with the identity: cover = brand.studioartifice.com, then the site (identity-site.mp4); hover = the marks. The story has 5 guideline screens before the two figures. Title "Brand Identity + Site for Studio Artifice".
 - Codex Foundry is "A Digital Metalsmith Shop" (Renaise). Cover, hover + the story shot re-shot from the live site after its own update (Reliquary + Artifactory listed separately). Site copy says "started in 2025", the card says 2024.
 - Reliquary links go to reliquary.codexfoundry.com. artifactory.codexfoundry.com is being handed to the poster editor, which keeps the name Artifactory.
+- Later the same night (Renaise): RELIQUARY cover = the interface in use on neutral grounds (ui.mp4), hover = the relic grid still; the grid film moved into the story. Studio Artifice cover = studioartifice.com alone, filmed at 1024 wide so the layout fills the frame (web.mp4), hover = the marks.
+- Signature: aberration fringe under the ink (.sig-mk .ab), red inside, blue outside. It opens once the ink dries; hover widens it.
+- Globe reshuffled: atlas.json `order`, written by stage/globe/shuffle.py (run after build-atlas.py, any seed). No tile sits beside one from its own project.
+- Phone links row: 1rem, one line, 44px targets.
