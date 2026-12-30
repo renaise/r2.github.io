@@ -207,3 +207,8 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Idler card cover = idler.ai Skill Profile sweep (scripts/idler-skill-profile-capture.mjs); story still opens on the tabs clip.
 - Rail: Public work link removed.
 - Light mode: ink #646464 / alpha steps on rgb 100; globe rim fades to the page in light (opacity .02+.98*f^1.9).
+
+## 2026-12-29
+- Specimen (specimen.studioartifice.com) added after ARTIFACTORY: card, case study, /specimen, /work/specimen. Cover = the live site recorded (stage/specimen/cover.mp4), hover = the Relations view.
+- ARTIFACTORY cover re-shot in Object mode, the view the tool opens in now: stage/artifactory/object.mp4, hover object-end.webp. The Edit mode recording (edit.mp4) stays unreferenced.
+- build-public-index.py and sync-work-pages.py escape apostrophes differently, so running one rewrites pages the other wrote. Only commit the pages you meant to change.
