@@ -524,13 +524,13 @@
      the stroke sit under the ink, one per wavelength, each scaled a little from the middle of the R:
      red falls inside the loop, blue outside. They start flush under the ink and split once it is
      dry; hover opens them further. --ab is the spread, in scale. */
-  .side .brand .sig-mk{overflow:visible;--ab:.034;}
+  .side .brand .sig-mk{overflow:visible;--ab:.075;}
   .sig-mk .ab{fill:var(--c);transform-box:view-box;transform-origin:430px 330px;
     transform:scale(calc(1 + var(--k) * var(--ab)));transition:transform 1.6s cubic-bezier(.2,.7,.2,1);}
   .side .brand .sig-mk.write{--ab:0;}
-  .sig-mk .fringe{filter:blur(4px);}   /* user units: about a third of a pixel */
+  .sig-mk .fringe{filter:blur(5px);}   /* user units: about a third of a pixel */
   .sig-mk.write .fringe{visibility:hidden;}
-  .side .brand:hover .sig-mk:not(.write),.side .brand:focus-visible .sig-mk:not(.write){--ab:.062;}
+  .side .brand:hover .sig-mk:not(.write),.side .brand:focus-visible .sig-mk:not(.write){--ab:.12;}
   .side .brand:hover .sig-mk .ab{transition-duration:.6s;}
   @media(prefers-reduced-motion:reduce){ .sig-mk .ab{transition:none;} }
   .side .brand:hover .sig-mk .ink,.side .brand:focus-visible .sig-mk .ink{fill:var(--accent);}

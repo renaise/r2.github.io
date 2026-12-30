@@ -227,3 +227,4 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Studios + Roles: Porto Rocha, Interface Designer, 2026 (added at Renaise's direction). The role only: no client or project is named.
 - RELIQUARY cover = sculpting in Edit mode (sculpt.mp4: egg to marble head, 2x speed), hover = the finished head; the Object mode film moved into the story. To refilm: stay in Edit mode, since leaving it resets the camera; drag 80px right to square the mirror plane to the camera.
 - Milestones: Onassis ONX Fellow is back (removed 2026-11-29), year only like its neighbors; the Prompting Playbook row carries the Studio Artifice logo in place of the typed SAFX.
+- Signature aberration doubled (--ab .034 to .075, hover .12).
