@@ -452,20 +452,27 @@ read.** Four sections where the store has the four-part text;
 where it does not, the hook is the Overview and that is the whole entry. Nothing is
 authored twice and nothing announces the absence.
 
-**Four projects carry their system inline.** Idler renders the accents, the twelve-step
-neutral scale, the six Matter units and the type ladder from `id-idler.pages.dev`; Artifice
-renders carbon, chalk, cobalt on both grounds, the mark minimums, WHITEBOX/BLACKBOX and the
-type ladder from `brand.artificenyc.org`. Values are read off the live guidelines and checked
-against them, never transcribed from a picture. The Matter units are drawn from a form-and-state
-pair rather than shipped as six files, so there can be a sixth and not a seventh. Both link out
-under **Open the guidelines**, set as the `.cs-cta` capsule (dotted `--line` border, 999px
-radius, `.8rem` Diatype, arrow; accent on hover) that closes the section after every specimen.
-The ledger's live-site link uses the same capsule.
+**One System template for every identity + design system** (Renaise, 2026-12-30). Idler, Studio
+Artifice, Osmosis, Lighthouse, Artifice NYC, Maestro, Biota, SOOT and FLORA all draw from
+`systemBlock()`. Same groups, same order: **Color** (named chips, then the ramp), **Typefaces**,
+**Type hierarchy**, **Primitives**, **Marks**, **Rules**, **Components**, **References**, link.
+A group with no documented source is left out, never filled in. Chips sit on six columns (three
+on a phone). Each type step is drawn at its real size, with one spec line under it in the fixed
+order Face, Weight, Size, Leading, Tracking; on a phone the ladder shrinks together so the
+largest step is 11vw. Add a project by adding data to `system`, not markup.
 
-**Two type roles in the System and Compare blocks, and no more** (`.cs-sys`, 2026-09-28):
-**Label**, `.62rem` caps, `.1em` tracking, `--sw4` (section labels, table heads, hex values,
-tokens, ramp codes); **Value**, `.72rem` Diatype, 400, `--sw2` (names, steps, table cells,
-terms). Specimens (the Aa, the chips) are the only other sizes in the block.
+**Faces.** Sorts Mill Goudy, Chivo Mono, JetBrains Mono and Geist are open fonts, served from
+`fonts/specimen/`. Tekio, PX Grotesk, Exposure, Neue Haas, PP Neue Montreal, Helvetica Now,
+FT System, Lab Grotesque and Diatype Rounded are licensed: the page names them and sets the
+sample in the visitor's copy, or Diatype. Don't upload trial or licensed files.
+
+**Sources.** Idler `id-idler.pages.dev`; Artifice NYC `brand.artificenyc.org`; Studio Artifice
+`brand.studioartifice.com`; Maestro `id-maestro.pages.dev`; Biota the app's own tokens; SOOT
+colors sampled from the Liquid Metal board, face from soot.com, no published type ladder.
+
+**Two type roles in the System block.** Group heading, `.8rem` Diatype `--sw2`. Spec text,
+`.72rem` Diatype, `--sw2` for names and `--sw3` for values (AA in both themes), sentence case, proportional figures.
+Compare keeps its own Label and Value roles.
 
 **Idler's system is pulled at runtime, not copied.** `id-idler.pages.dev` serves
 `access-control-allow-origin: *`, so the panel fetches the guidelines and reads the values off
