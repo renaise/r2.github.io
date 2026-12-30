@@ -15,7 +15,7 @@
 - [Aputure](https://renaise.com/work/aputure/): A Global Website for Film Lighting. Role: Art Director + Designer.
 - [Google Labs](https://renaise.com/work/depictions-of-original-sin/): The Depictions of Original Sin. Role: Creative Director.
 - [Biota](https://renaise.com/work/biota/): An AI Image + Video App Built on Templates. Role: Designer + Developer.
-- [Studio Artifice](https://renaise.com/work/studio-artifice/): Site + Identity for Studio Artifice. Role: Founder + Creative Director.
+- [Studio Artifice](https://renaise.com/work/studio-artifice/): Brand Identity + Site for Studio Artifice. Role: Founder + Creative Director.
 - [Lighthouse](https://renaise.com/work/lighthouse/): An Identity + Website for U.S. Work Visas. Role: Lead Designer.
 - [The Artifact Index](https://renaise.com/work/the-artifact-index/): A Public Archive of Creative Process. Role: Creative Director.
 - [Artifice NYC](https://renaise.com/work/artifice-brand/): An Identity for a Cultural Research Nonprofit. Role: Creative Director.
@@ -25,6 +25,6 @@
 - [Vamos](https://renaise.com/work/vamos/): A Trip Planner for Groups. Role: Design Director.
 - [Fielder](https://renaise.com/work/fielder/): An Image Map That Runs in the Browser. Role: Designer + Developer.
 - [Moshpit](https://renaise.com/work/moshpit/): Shareable Collections from Saved Posts. Role: Designer + Developer.
-- [Codex Foundry](https://renaise.com/work/codex-foundry/): Consumer App Studio. Role: Founder.
+- [Codex Foundry](https://renaise.com/work/codex-foundry/): A Digital Metalsmith Shop. Role: Founder.
 - [Mythra](https://renaise.com/work/mythra/): A Protocol for Opening Live Websites in Chat. Role: Co-author.
 - [rememe](https://renaise.com/work/rememe/): Recomposable Meme Templates. Role: Product Designer.
