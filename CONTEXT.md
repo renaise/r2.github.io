@@ -262,3 +262,9 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Specimen now reads Artifoundry and links to artifoundry.codexfoundry.com (Renaise). Slug, /specimen and stage/specimen are unchanged. Wordmark redrawn in the same face (assets/logos/artifoundry.svg, Libre Caslon Text 540). Numbers updated to the live site: 1,167 typefaces, 596 open, 1469 to now.
 - Maestro is identity only (Renaise): cover = the identity board, hover = the guidelines cover, filed under Identity + Design systems. The staff portal, member app, Lab and software references are out of the case study; their files stay in stage/maestro because digital-platforms/v2 uses some.
 - Reliquary hover = its current opening screen, the peeled sphere (peeled.webp). Playbook refilmed after its same-day type change (Newsreader, circles in place of hexagons).
+
+## 2026-12-30 · Social card: signature on top, slower
+- Preview title is "Renaise · Creative Director" (og:title + twitter:title). The browser tab title is unchanged.
+- `scripts/og-globe.mjs` now writes `assets/og-signature.{gif,mp4,jpg}`: the rail's signature with its color fringe above the live globe, one turn in 28s (was 14s). It starts on the Luna100 posters because most apps show only the first frame; `START` moves it.
+- `scripts/og-palette.py` builds the GIF palette. ffmpeg's own palette turned the fringe gray.
+- New file names on purpose, so apps that cached the old card fetch this one. The old og-globe files stay for digital-platforms/v2.
