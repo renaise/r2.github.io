@@ -11,7 +11,7 @@
 - [Osmosis](https://renaise.com/work/osmosis/): Identity + Site for an RL Lab. Role: Brand Designer.
 - [SOOT](https://renaise.com/work/soot/): Vector Search with Visual Collections. Role: Lead Product Designer.
 - [FLORA](https://renaise.com/work/flora/): A Node Canvas for AI Image + Video Models. Role: Founding Designer.
-- [Maestro](https://renaise.com/work/maestro/): Membership + Programming Software for Institutions. Role: Design Lead.
+- [Maestro](https://renaise.com/work/maestro/): An Identity Drawn from Orchestra Seating. Role: Design Lead.
 - [Aputure](https://renaise.com/work/aputure/): A Global Website for Film Lighting. Role: Art Director + Designer.
 - [Google Labs](https://renaise.com/work/depictions-of-original-sin/): The Depictions of Original Sin. Role: Creative Director.
 - [Biota](https://renaise.com/work/biota/): An AI Image + Video App Built on Templates. Role: Designer + Developer.
@@ -22,7 +22,7 @@
 - [Artifice Store](https://renaise.com/work/artifice-store/): Merch Collection for Artifice NYC. Role: Creative Director.
 - [RELIQUARY](https://renaise.com/work/artifactory/): A Browser Tool for Making 3D Embeds. Role: Designer + Developer.
 - [CineBox](https://renaise.com/work/cinebox/): A Film Reference Search by Mood + Color. Role: Designer + Developer.
-- [Specimen](https://renaise.com/work/specimen/): A Gallery + History of Typefaces. Role: Designer + Developer.
+- [Artifoundry](https://renaise.com/work/specimen/): A Gallery + History of Typefaces. Role: Designer + Developer.
 - [Prompting Playbook](https://renaise.com/work/prompting-playbook/): Explain Generative Media like I am 5. Role: Author + Designer.
 - [Vamos](https://renaise.com/work/vamos/): A Trip Planner for Groups. Role: Design Director.
 - [Fielder](https://renaise.com/work/fielder/): An Image Map That Runs in the Browser. Role: Designer + Developer.
