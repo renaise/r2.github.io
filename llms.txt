@@ -19,11 +19,11 @@
 - [Lighthouse](https://renaise.com/work/lighthouse/): An Identity + Website for U.S. Work Visas. Role: Lead Designer.
 - [The Artifact Index](https://renaise.com/work/the-artifact-index/): The Artifacts of Science Fiction. Role: Creative Director.
 - [Artifice NYC](https://renaise.com/work/artifice-brand/): An Identity for a Cultural Research Nonprofit. Role: Creative Director.
-- [Artifice Store](https://renaise.com/work/artifice-store/): A Campaign + Collection for a Cultural Research Nonprofit. Role: Creative Director.
+- [Artifice Store](https://renaise.com/work/artifice-store/): Merch Collection for Artifice NYC. Role: Creative Director.
 - [RELIQUARY](https://renaise.com/work/artifactory/): A Browser Tool for Making 3D Embeds. Role: Designer + Developer.
 - [CineBox](https://renaise.com/work/cinebox/): A Film Reference Search by Mood + Color. Role: Designer + Developer.
 - [Specimen](https://renaise.com/work/specimen/): A Gallery + History of Typefaces. Role: Designer + Developer.
-- [Prompting Playbook](https://renaise.com/work/prompting-playbook/): ELI5 Generative Media. Role: Author + Designer.
+- [Prompting Playbook](https://renaise.com/work/prompting-playbook/): Explain Generative Media like I am 5. Role: Author + Designer.
 - [Vamos](https://renaise.com/work/vamos/): A Trip Planner for Groups. Role: Design Director.
 - [Fielder](https://renaise.com/work/fielder/): An Image Map That Runs in the Browser. Role: Designer + Developer.
 - [Moshpit](https://renaise.com/work/moshpit/): Shareable Collections from Saved Posts. Role: Designer + Developer.
