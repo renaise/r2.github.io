@@ -244,3 +244,8 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Luna100: six signage images added at Renaise's go-ahead, labeled as mockups in the text.
 - Artifice Store: the cover film now cuts to the shop website scrolling, and hover shows the site (Renaise: it should reveal the website).
 - Codex Foundry's year is 2025 (Renaise).
+- Artifice Store: the film opens on the website, hover is the hat front + back (her order). About text = New York market research; sources: pfnyc.org fashion report (Sept 2024), the store's own 2026-11-13 price comparison, Who What Wear on NYFW spring 2027.
+- Logos in Milestones, Studios + Roles, Information: the art ran to the edge of its file and got shaved, worst on Studio Artifice. Each file now has 6% clear space and its --r/--h grew to match. Keep that space in any new logo.
+- Symbiota: same original film (biota_fish.mp4), only the frames where the whole fish is in view, slowed and played out and back, so nothing is cut and the loop has no ghost.
+- Fielder, Vamos + Prompting Playbook refilmed from the live sites. The Playbook has 46 pages and a new fourth chapter on the history of generative media.
+- Information explains web to world; footnote 1 points to it.
