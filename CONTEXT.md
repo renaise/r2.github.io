@@ -225,3 +225,4 @@ The section's row rule is its only divider (card border dropped to avoid paralle
 - Maestro re-recorded from the live builds (app-*.mp4, p-maestrocms with the clock set to 2026-10-18 18:10, the member app's own demo date, so both sides show the same concert). Cover = staff portal + member app; hover = the identity board, whose film moved into the story. Copy follows: the CMS section is now called Platform.
 - Osmosis title: Identity + Site for an RL Lab.
 - Studios + Roles: Porto Rocha, Interface Designer, 2026 (added at Renaise's direction). The role only: no client or project is named.
+- RELIQUARY cover = sculpting in Edit mode (sculpt.mp4: egg to marble head, 2x speed), hover = the finished head; the Object mode film moved into the story. To refilm: stay in Edit mode, since leaving it resets the camera; drag 80px right to square the mirror plane to the camera.
